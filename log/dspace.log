@@ -1,0 +1,6 @@
+2026-05-22 07:46:11,197 WARN  unknown unknown org.dspace.app.rest.security.jwt.JWTTokenHandler @ 0:0:0:0:0:0:0:1 tried to use an expired or non-valid token
+2026-05-22 07:46:11,510 INFO  unknown fabb3ec2-c165-4ebb-95f9-d95544f42147 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2026-05-22 07:46:11,563 WARN  unknown unknown org.dspace.app.rest.security.jwt.JWTTokenHandler @ 0:0:0:0:0:0:0:1 tried to use an expired or non-valid token
+2026-05-22 07:46:11,563 INFO  unknown e2a1511d-662f-4599-92a6-ce45f930b19d org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/security/csrf] originated from http://localhost:4000/
+2026-05-22 07:46:11,588 WARN  unknown unknown org.dspace.app.rest.security.jwt.JWTTokenHandler @ 0:0:0:0:0:0:0:1 tried to use an expired or non-valid token
+2026-05-22 07:46:11,589 WARN  unknown unknown org.dspace.app.rest.security.jwt.JWTTokenHandler @ 0:0:0:0:0:0:0:1 tried to use an expired or non-valid token

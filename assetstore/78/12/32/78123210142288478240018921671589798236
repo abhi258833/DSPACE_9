@@ -1,0 +1,444 @@
+2026-01-14 15:26:05.504 INFO import - 86 @ The script has started
+2026-01-14 15:26:05.508 INFO import - 86 @ Destination collections:
+2026-01-14 15:26:05.511 INFO import - 86 @ Owning Collection: Purchase
+2026-01-14 15:26:06.099 ERROR import - 86 @ 'D:/techbets_manufacturing/dspace/imports' as defined by the key 'org.dspace.app.batchitemimport.work.dir' in dspace.cfg is not a valid directory
+2026-01-14 15:26:06.144 INFO import - 86 @ Extracting file: 1/contents
+2026-01-14 15:26:06.148 INFO import - 86 @ Extracting file: 1/dublin_core.xml
+2026-01-14 15:26:06.150 INFO import - 86 @ Extracting file: 1/Purchase-Order-1.pdf
+2026-01-14 15:26:06.287 INFO import - 86 @ Extracting file: 1/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.289 INFO import - 86 @ Extracting file: 10/contents
+2026-01-14 15:26:06.292 INFO import - 86 @ Extracting file: 10/dublin_core.xml
+2026-01-14 15:26:06.293 INFO import - 86 @ Extracting file: 10/Purchase-Order-10.pdf
+2026-01-14 15:26:06.301 INFO import - 86 @ Extracting file: 10/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.304 INFO import - 86 @ Extracting file: 11/contents
+2026-01-14 15:26:06.306 INFO import - 86 @ Extracting file: 11/dublin_core.xml
+2026-01-14 15:26:06.308 INFO import - 86 @ Extracting file: 11/Purchase-Order-11.pdf
+2026-01-14 15:26:06.342 INFO import - 86 @ Extracting file: 11/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.346 INFO import - 86 @ Extracting file: 12/contents
+2026-01-14 15:26:06.348 INFO import - 86 @ Extracting file: 12/dublin_core.xml
+2026-01-14 15:26:06.349 INFO import - 86 @ Extracting file: 12/Purchase-Order-12.pdf
+2026-01-14 15:26:06.354 INFO import - 86 @ Extracting file: 12/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.357 INFO import - 86 @ Extracting file: 13/contents
+2026-01-14 15:26:06.359 INFO import - 86 @ Extracting file: 13/dublin_core.xml
+2026-01-14 15:26:06.361 INFO import - 86 @ Extracting file: 13/Purchase-Order-1.pdf
+2026-01-14 15:26:06.380 INFO import - 86 @ Extracting file: 13/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.382 INFO import - 86 @ Extracting file: 14/contents
+2026-01-14 15:26:06.386 INFO import - 86 @ Extracting file: 14/dublin_core.xml
+2026-01-14 15:26:06.388 INFO import - 86 @ Extracting file: 14/Purchase-Order-2.pdf
+2026-01-14 15:26:06.428 INFO import - 86 @ Extracting file: 14/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.431 INFO import - 86 @ Extracting file: 15/contents
+2026-01-14 15:26:06.469 INFO import - 86 @ Extracting file: 15/dublin_core.xml
+2026-01-14 15:26:06.472 INFO import - 86 @ Extracting file: 15/Purchase-Order-3.pdf
+2026-01-14 15:26:06.482 INFO import - 86 @ Extracting file: 15/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.487 INFO import - 86 @ Extracting file: 16/contents
+2026-01-14 15:26:06.491 INFO import - 86 @ Extracting file: 16/dublin_core.xml
+2026-01-14 15:26:06.494 INFO import - 86 @ Extracting file: 16/Purchase-Order-4.pdf
+2026-01-14 15:26:06.513 INFO import - 86 @ Extracting file: 16/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.515 INFO import - 86 @ Extracting file: 17/contents
+2026-01-14 15:26:06.516 INFO import - 86 @ Extracting file: 17/dublin_core.xml
+2026-01-14 15:26:06.519 INFO import - 86 @ Extracting file: 17/Purchase-Order-5.pdf
+2026-01-14 15:26:06.530 INFO import - 86 @ Extracting file: 17/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.531 INFO import - 86 @ Extracting file: 18/contents
+2026-01-14 15:26:06.533 INFO import - 86 @ Extracting file: 18/dublin_core.xml
+2026-01-14 15:26:06.535 INFO import - 86 @ Extracting file: 18/Purchase-Order-6.pdf
+2026-01-14 15:26:06.576 INFO import - 86 @ Extracting file: 18/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.577 INFO import - 86 @ Extracting file: 19/contents
+2026-01-14 15:26:06.580 INFO import - 86 @ Extracting file: 19/dublin_core.xml
+2026-01-14 15:26:06.581 INFO import - 86 @ Extracting file: 19/Purchase-Order-7.pdf
+2026-01-14 15:26:06.586 INFO import - 86 @ Extracting file: 19/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.587 INFO import - 86 @ Extracting file: 2/contents
+2026-01-14 15:26:06.589 INFO import - 86 @ Extracting file: 2/dublin_core.xml
+2026-01-14 15:26:06.591 INFO import - 86 @ Extracting file: 2/Purchase-Order-2.pdf
+2026-01-14 15:26:06.613 INFO import - 86 @ Extracting file: 2/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.615 INFO import - 86 @ Extracting file: 20/contents
+2026-01-14 15:26:06.616 INFO import - 86 @ Extracting file: 20/dublin_core.xml
+2026-01-14 15:26:06.617 INFO import - 86 @ Extracting file: 20/Purchase-Order-8.pdf
+2026-01-14 15:26:06.627 INFO import - 86 @ Extracting file: 20/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.628 INFO import - 86 @ Extracting file: 3/contents
+2026-01-14 15:26:06.629 INFO import - 86 @ Extracting file: 3/dublin_core.xml
+2026-01-14 15:26:06.630 INFO import - 86 @ Extracting file: 3/Purchase-Order-3.pdf
+2026-01-14 15:26:06.635 INFO import - 86 @ Extracting file: 3/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.639 INFO import - 86 @ Extracting file: 4/contents
+2026-01-14 15:26:06.640 INFO import - 86 @ Extracting file: 4/dublin_core.xml
+2026-01-14 15:26:06.641 INFO import - 86 @ Extracting file: 4/Purchase-Order-4.pdf
+2026-01-14 15:26:06.649 INFO import - 86 @ Extracting file: 4/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.652 INFO import - 86 @ Extracting file: 5/contents
+2026-01-14 15:26:06.656 INFO import - 86 @ Extracting file: 5/dublin_core.xml
+2026-01-14 15:26:06.657 INFO import - 86 @ Extracting file: 5/Purchase-Order-5.pdf
+2026-01-14 15:26:06.663 INFO import - 86 @ Extracting file: 5/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.665 INFO import - 86 @ Extracting file: 6/contents
+2026-01-14 15:26:06.667 INFO import - 86 @ Extracting file: 6/dublin_core.xml
+2026-01-14 15:26:06.669 INFO import - 86 @ Extracting file: 6/Purchase-Order-6.pdf
+2026-01-14 15:26:06.699 INFO import - 86 @ Extracting file: 6/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.700 INFO import - 86 @ Extracting file: 7/contents
+2026-01-14 15:26:06.702 INFO import - 86 @ Extracting file: 7/dublin_core.xml
+2026-01-14 15:26:06.704 INFO import - 86 @ Extracting file: 7/Purchase-Order-7.pdf
+2026-01-14 15:26:06.707 INFO import - 86 @ Extracting file: 7/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.904 INFO import - 86 @ Extracting file: 8/contents
+2026-01-14 15:26:06.905 INFO import - 86 @ Extracting file: 8/dublin_core.xml
+2026-01-14 15:26:06.906 INFO import - 86 @ Extracting file: 8/Purchase-Order-8.pdf
+2026-01-14 15:26:06.911 INFO import - 86 @ Extracting file: 8/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:06.912 INFO import - 86 @ Extracting file: 9/contents
+2026-01-14 15:26:06.914 INFO import - 86 @ Extracting file: 9/dublin_core.xml
+2026-01-14 15:26:06.915 INFO import - 86 @ Extracting file: 9/Purchase-Order-9.pdf
+2026-01-14 15:26:06.920 INFO import - 86 @ Extracting file: 9/Thumbnail_TIT_01.jpg
+2026-01-14 15:26:07.043 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\1\dublin_core.xml
+2026-01-14 15:26:07.043 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Alpha Engineering Pvt. Ltd.
+2026-01-14 15:26:07.063 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Purchase Requisition (PR)
+2026-01-14 15:26:07.064 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: PR-2025-001
+2026-01-14 15:26:07.071 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: ABC Metals Pvt. Ltd.
+2026-01-14 15:26:07.073 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Stainless Steel Sheets
+2026-01-14 15:26:07.076 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 1200
+2026-01-14 15:26:07.077 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 450
+2026-01-14 15:26:07.081 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 540000
+2026-01-14 15:26:07.086 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Pending Approval
+2026-01-14 15:26:07.089 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-12
+2026-01-14 15:26:07.090 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 30 Days
+2026-01-14 15:26:07.094 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\1\contents
+2026-01-14 15:26:07.194 INFO import - 86 @ 	Bitstream: Purchase-Order-1.pdf
+2026-01-14 15:26:07.261 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:07.261 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:07.261 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:07.502 INFO import - 86 @ 0 1
+2026-01-14 15:26:07.522 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\10\dublin_core.xml
+2026-01-14 15:26:07.522 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: NovaTech Components Ltd.
+2026-01-14 15:26:07.525 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Purchase Order (PO)
+2026-01-14 15:26:07.527 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: PO-2025-112
+2026-01-14 15:26:07.529 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: Prime Polymers Ltd.
+2026-01-14 15:26:07.530 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Plastic Components
+2026-01-14 15:26:07.533 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 15000
+2026-01-14 15:26:07.534 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 22
+2026-01-14 15:26:07.536 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 330000
+2026-01-14 15:26:07.538 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Active
+2026-01-14 15:26:07.540 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-02-02
+2026-01-14 15:26:07.541 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 45 Days
+2026-01-14 15:26:07.544 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\10\contents
+2026-01-14 15:26:07.665 INFO import - 86 @ 	Bitstream: Purchase-Order-10.pdf
+2026-01-14 15:26:07.740 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:07.740 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:07.740 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:08.009 INFO import - 86 @ 1 10
+2026-01-14 15:26:08.092 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\11\dublin_core.xml
+2026-01-14 15:26:08.104 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Prime Metal Works
+2026-01-14 15:26:08.105 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Goods Receipt Note (GRN)
+2026-01-14 15:26:08.107 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: GRN-2025-055
+2026-01-14 15:26:08.108 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: SteelPoint Traders
+2026-01-14 15:26:08.111 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Industrial Bearings
+2026-01-14 15:26:08.111 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 300
+2026-01-14 15:26:08.113 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 850
+2026-01-14 15:26:08.114 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 255000
+2026-01-14 15:26:08.116 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Received
+2026-01-14 15:26:08.117 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-02-18
+2026-01-14 15:26:08.119 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 24 Days
+2026-01-14 15:26:08.134 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\11\contents
+2026-01-14 15:26:08.470 INFO import - 86 @ 	Bitstream: Purchase-Order-11.pdf
+2026-01-14 15:26:08.514 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:08.515 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:08.516 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:08.676 INFO import - 86 @ 2 11
+2026-01-14 15:26:08.684 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\12\dublin_core.xml
+2026-01-14 15:26:08.685 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Alpha Engineering Pvt. Ltd.
+2026-01-14 15:26:08.687 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Vendor Invoice
+2026-01-14 15:26:08.689 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: INV-2025-447
+2026-01-14 15:26:08.690 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: Global Machineries
+2026-01-14 15:26:08.692 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Hydraulic Pumps
+2026-01-14 15:26:08.694 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 250
+2026-01-14 15:26:08.695 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 14000
+2026-01-14 15:26:08.697 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 3500000
+2026-01-14 15:26:08.699 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Pending Payment
+2026-01-14 15:26:08.701 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-02-21
+2026-01-14 15:26:08.702 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 45 Days
+2026-01-14 15:26:08.705 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\12\contents
+2026-01-14 15:26:08.871 INFO import - 86 @ 	Bitstream: Purchase-Order-12.pdf
+2026-01-14 15:26:08.914 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:08.915 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:08.917 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:09.017 INFO import - 86 @ 3 12
+2026-01-14 15:26:09.024 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\13\dublin_core.xml
+2026-01-14 15:26:09.025 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Alpha Engineering Pvt. Ltd.
+2026-01-14 15:26:09.025 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Purchase Requisition (PR)
+2026-01-14 15:26:09.026 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: PR-2025-001
+2026-01-14 15:26:09.027 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: ABC Metals Pvt. Ltd.
+2026-01-14 15:26:09.027 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Stainless Steel Sheets
+2026-01-14 15:26:09.027 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 1200
+2026-01-14 15:26:09.029 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 450
+2026-01-14 15:26:09.030 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 540000
+2026-01-14 15:26:09.030 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Pending Approval
+2026-01-14 15:26:09.031 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-12
+2026-01-14 15:26:09.032 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 30 Days
+2026-01-14 15:26:09.034 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\13\contents
+2026-01-14 15:26:09.094 INFO import - 86 @ 	Bitstream: Purchase-Order-1.pdf
+2026-01-14 15:26:09.126 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:09.127 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:09.127 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:09.219 INFO import - 86 @ 4 13
+2026-01-14 15:26:09.227 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\14\dublin_core.xml
+2026-01-14 15:26:09.227 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Zenith Manufacturing Co.
+2026-01-14 15:26:09.228 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Request for Quotation (RFQ)
+2026-01-14 15:26:09.229 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: RFQ-2025-014
+2026-01-14 15:26:09.230 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: MetalWorks India
+2026-01-14 15:26:09.230 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Machine Spare Parts
+2026-01-14 15:26:09.231 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 2300
+2026-01-14 15:26:09.232 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 127
+2026-01-14 15:26:09.234 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 8500
+2026-01-14 15:26:09.236 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Sent to Vendor
+2026-01-14 15:26:09.237 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-18
+2026-01-14 15:26:09.240 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\14\contents
+2026-01-14 15:26:09.440 INFO import - 86 @ 	Bitstream: Purchase-Order-2.pdf
+2026-01-14 15:26:09.485 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:09.485 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:09.485 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:09.599 INFO import - 86 @ 5 14
+2026-01-14 15:26:09.608 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\15\dublin_core.xml
+2026-01-14 15:26:09.609 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: BlueRock Industrial Systems
+2026-01-14 15:26:09.610 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Quotation
+2026-01-14 15:26:09.610 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: QT-2025-067
+2026-01-14 15:26:09.611 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: RapidTools Supplies
+2026-01-14 15:26:09.612 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Cutting Tools
+2026-01-14 15:26:09.613 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 500
+2026-01-14 15:26:09.614 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 120
+2026-01-14 15:26:09.615 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 60000
+2026-01-14 15:26:09.616 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Under Review
+2026-01-14 15:26:09.618 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-22
+2026-01-14 15:26:09.619 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 30 Days
+2026-01-14 15:26:09.620 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\15\contents
+2026-01-14 15:26:09.696 INFO import - 86 @ 	Bitstream: Purchase-Order-3.pdf
+2026-01-14 15:26:09.747 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:09.749 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:09.751 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:09.960 INFO import - 86 @ 6 15
+2026-01-14 15:26:09.971 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\16\dublin_core.xml
+2026-01-14 15:26:09.971 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: NovaTech Components Ltd.
+2026-01-14 15:26:09.972 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Purchase Order (PO)
+2026-01-14 15:26:09.974 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: PO-2025-112
+2026-01-14 15:26:09.975 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: Prime Polymers Ltd.
+2026-01-14 15:26:09.976 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Plastic Components
+2026-01-14 15:26:09.977 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 15000
+2026-01-14 15:26:09.978 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 22
+2026-01-14 15:26:09.978 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 330000
+2026-01-14 15:26:09.979 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Active
+2026-01-14 15:26:09.980 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-02-02
+2026-01-14 15:26:09.982 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 45 Days
+2026-01-14 15:26:09.983 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\16\contents
+2026-01-14 15:26:10.087 INFO import - 86 @ 	Bitstream: Purchase-Order-4.pdf
+2026-01-14 15:26:10.173 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:10.175 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:10.175 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:10.392 INFO import - 86 @ 7 16
+2026-01-14 15:26:10.401 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\17\dublin_core.xml
+2026-01-14 15:26:10.401 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Prime Metal Works
+2026-01-14 15:26:10.402 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Goods Receipt Note (GRN)
+2026-01-14 15:26:10.404 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: GRN-2025-055
+2026-01-14 15:26:10.405 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: SteelPoint Traders
+2026-01-14 15:26:10.406 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Industrial Bearings
+2026-01-14 15:26:10.407 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 300
+2026-01-14 15:26:10.408 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 850
+2026-01-14 15:26:10.409 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 255000
+2026-01-14 15:26:10.410 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Received
+2026-01-14 15:26:10.411 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-02-18
+2026-01-14 15:26:10.412 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 46 Days
+2026-01-14 15:26:10.414 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\17\contents
+2026-01-14 15:26:10.522 INFO import - 86 @ 	Bitstream: Purchase-Order-5.pdf
+2026-01-14 15:26:10.628 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:10.628 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:10.629 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:10.789 INFO import - 86 @ 8 17
+2026-01-14 15:26:10.797 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\18\dublin_core.xml
+2026-01-14 15:26:10.797 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Alpha Engineering Pvt. Ltd.
+2026-01-14 15:26:10.798 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Vendor Invoice
+2026-01-14 15:26:10.799 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: INV-2025-447
+2026-01-14 15:26:10.800 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: Global Machineries
+2026-01-14 15:26:10.800 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Hydraulic Pumps
+2026-01-14 15:26:10.801 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 250
+2026-01-14 15:26:10.801 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 14000
+2026-01-14 15:26:10.803 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 3500000
+2026-01-14 15:26:10.804 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Pending Payment
+2026-01-14 15:26:10.805 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-02-21
+2026-01-14 15:26:10.806 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 45 Days
+2026-01-14 15:26:10.807 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\18\contents
+2026-01-14 15:26:10.961 INFO import - 86 @ 	Bitstream: Purchase-Order-6.pdf
+2026-01-14 15:26:11.025 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:11.026 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:11.026 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:11.219 INFO import - 86 @ 9 18
+2026-01-14 15:26:11.237 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\19\dublin_core.xml
+2026-01-14 15:26:11.238 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Alpha Engineering Pvt. Ltd.
+2026-01-14 15:26:11.240 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Purchase Requisition (PR)
+2026-01-14 15:26:11.242 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: PR-2025-001
+2026-01-14 15:26:11.243 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: ABC Metals Pvt. Ltd.
+2026-01-14 15:26:11.246 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Stainless Steel Sheets
+2026-01-14 15:26:11.248 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 1200
+2026-01-14 15:26:11.251 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 450
+2026-01-14 15:26:11.252 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 540000
+2026-01-14 15:26:11.255 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Pending Approval
+2026-01-14 15:26:11.256 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-12
+2026-01-14 15:26:11.258 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 30 Days
+2026-01-14 15:26:11.259 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\19\contents
+2026-01-14 15:26:11.417 INFO import - 86 @ 	Bitstream: Purchase-Order-7.pdf
+2026-01-14 15:26:11.475 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:11.477 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:11.477 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:11.634 INFO import - 86 @ 10 19
+2026-01-14 15:26:11.644 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\2\dublin_core.xml
+2026-01-14 15:26:11.644 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Zenith Manufacturing Co.
+2026-01-14 15:26:11.646 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Request for Quotation (RFQ)
+2026-01-14 15:26:11.647 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: RFQ-2025-014
+2026-01-14 15:26:11.648 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: MetalWorks India
+2026-01-14 15:26:11.650 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Machine Spare Parts
+2026-01-14 15:26:11.651 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 400
+2026-01-14 15:26:11.651 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 346
+2026-01-14 15:26:11.653 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 15000
+2026-01-14 15:26:11.653 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Sent to Vendor
+2026-01-14 15:26:11.654 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-18
+2026-01-14 15:26:11.655 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\2\contents
+2026-01-14 15:26:11.790 INFO import - 86 @ 	Bitstream: Purchase-Order-2.pdf
+2026-01-14 15:26:11.845 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:11.845 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:11.846 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:12.029 INFO import - 86 @ 11 2
+2026-01-14 15:26:12.049 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\20\dublin_core.xml
+2026-01-14 15:26:12.050 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Zenith Manufacturing Co.
+2026-01-14 15:26:12.051 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Request for Quotation (RFQ)
+2026-01-14 15:26:12.052 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: RFQ-2025-014
+2026-01-14 15:26:12.054 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: MetalWorks India
+2026-01-14 15:26:12.055 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Machine Spare Parts
+2026-01-14 15:26:12.056 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 4100
+2026-01-14 15:26:12.057 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 320
+2026-01-14 15:26:12.058 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 53000
+2026-01-14 15:26:12.060 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Sent to Vendor
+2026-01-14 15:26:12.061 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-18
+2026-01-14 15:26:12.063 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\20\contents
+2026-01-14 15:26:12.141 INFO import - 86 @ 	Bitstream: Purchase-Order-8.pdf
+2026-01-14 15:26:12.214 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:12.214 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:12.216 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:12.429 INFO import - 86 @ 12 20
+2026-01-14 15:26:12.466 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\3\dublin_core.xml
+2026-01-14 15:26:12.466 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: BlueRock Industrial Systems
+2026-01-14 15:26:12.467 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Quotation
+2026-01-14 15:26:12.468 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: QT-2025-067
+2026-01-14 15:26:12.469 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: RapidTools Supplies
+2026-01-14 15:26:12.469 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Cutting Tools
+2026-01-14 15:26:12.471 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 500
+2026-01-14 15:26:12.472 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 120
+2026-01-14 15:26:12.473 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 60000
+2026-01-14 15:26:12.473 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Under Review
+2026-01-14 15:26:12.474 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-22
+2026-01-14 15:26:12.475 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 30 Days
+2026-01-14 15:26:12.476 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\3\contents
+2026-01-14 15:26:12.540 INFO import - 86 @ 	Bitstream: Purchase-Order-3.pdf
+2026-01-14 15:26:12.609 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:12.610 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:12.610 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:12.827 INFO import - 86 @ 13 3
+2026-01-14 15:26:12.839 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\4\dublin_core.xml
+2026-01-14 15:26:12.839 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: NovaTech Components Ltd.
+2026-01-14 15:26:12.841 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Purchase Order (PO)
+2026-01-14 15:26:12.842 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: PO-2025-112
+2026-01-14 15:26:12.843 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: Prime Polymers Ltd.
+2026-01-14 15:26:12.845 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Plastic Components
+2026-01-14 15:26:12.847 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 15000
+2026-01-14 15:26:12.848 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 22
+2026-01-14 15:26:12.851 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 330000
+2026-01-14 15:26:12.854 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Active
+2026-01-14 15:26:12.858 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-02-02
+2026-01-14 15:26:12.858 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 45 Days
+2026-01-14 15:26:12.860 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\4\contents
+2026-01-14 15:26:13.059 INFO import - 86 @ 	Bitstream: Purchase-Order-4.pdf
+2026-01-14 15:26:13.137 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:13.138 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:13.139 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:13.411 INFO import - 86 @ 14 4
+2026-01-14 15:26:13.459 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\5\dublin_core.xml
+2026-01-14 15:26:13.459 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Prime Metal Works
+2026-01-14 15:26:13.461 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Goods Receipt Note (GRN)
+2026-01-14 15:26:13.462 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: GRN-2025-055
+2026-01-14 15:26:13.466 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: SteelPoint Traders
+2026-01-14 15:26:13.467 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Industrial Bearings
+2026-01-14 15:26:13.468 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 300
+2026-01-14 15:26:13.469 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 850
+2026-01-14 15:26:13.470 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 255000
+2026-01-14 15:26:13.471 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Received
+2026-01-14 15:26:13.471 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-02-18
+2026-01-14 15:26:13.472 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 34 days
+2026-01-14 15:26:13.474 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\5\contents
+2026-01-14 15:26:13.599 INFO import - 86 @ 	Bitstream: Purchase-Order-5.pdf
+2026-01-14 15:26:13.659 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:13.660 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:13.660 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:13.884 INFO import - 86 @ 15 5
+2026-01-14 15:26:13.921 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\6\dublin_core.xml
+2026-01-14 15:26:13.922 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Alpha Engineering Pvt. Ltd.
+2026-01-14 15:26:13.923 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Vendor Invoice
+2026-01-14 15:26:13.925 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: INV-2025-447
+2026-01-14 15:26:13.928 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: Global Machineries
+2026-01-14 15:26:13.930 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Hydraulic Pumps
+2026-01-14 15:26:13.932 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 250
+2026-01-14 15:26:13.932 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 14000
+2026-01-14 15:26:13.934 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 3500000
+2026-01-14 15:26:13.935 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Pending Payment
+2026-01-14 15:26:13.937 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-02-21
+2026-01-14 15:26:13.937 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 45 Days
+2026-01-14 15:26:13.939 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\6\contents
+2026-01-14 15:26:14.075 INFO import - 86 @ 	Bitstream: Purchase-Order-6.pdf
+2026-01-14 15:26:14.143 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:14.145 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:14.145 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:14.367 INFO import - 86 @ 16 6
+2026-01-14 15:26:14.376 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\7\dublin_core.xml
+2026-01-14 15:26:14.376 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Alpha Engineering Pvt. Ltd.
+2026-01-14 15:26:14.379 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Purchase Requisition (PR)
+2026-01-14 15:26:14.381 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: PR-2025-001
+2026-01-14 15:26:14.382 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: ABC Metals Pvt. Ltd.
+2026-01-14 15:26:14.384 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Stainless Steel Sheets
+2026-01-14 15:26:14.384 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 1200
+2026-01-14 15:26:14.385 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 450
+2026-01-14 15:26:14.386 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 540000
+2026-01-14 15:26:14.387 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Pending Approval
+2026-01-14 15:26:14.388 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-12
+2026-01-14 15:26:14.389 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 30 Days
+2026-01-14 15:26:14.390 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\7\contents
+2026-01-14 15:26:14.458 INFO import - 86 @ 	Bitstream: Purchase-Order-7.pdf
+2026-01-14 15:26:14.528 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:14.528 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:14.529 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:14.804 INFO import - 86 @ 17 7
+2026-01-14 15:26:14.822 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\8\dublin_core.xml
+2026-01-14 15:26:14.823 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: Zenith Manufacturing Co.
+2026-01-14 15:26:14.825 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Request for Quotation (RFQ)
+2026-01-14 15:26:14.826 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: RFQ-2025-014
+2026-01-14 15:26:14.828 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: MetalWorks India
+2026-01-14 15:26:14.831 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Machine Spare Parts
+2026-01-14 15:26:14.834 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 2100
+2026-01-14 15:26:14.835 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 366
+2026-01-14 15:26:14.837 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 30000
+2026-01-14 15:26:14.839 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Sent to Vendor
+2026-01-14 15:26:14.840 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-18
+2026-01-14 15:26:14.842 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\8\contents
+2026-01-14 15:26:15.227 INFO import - 86 @ 	Bitstream: Purchase-Order-8.pdf
+2026-01-14 15:26:15.294 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:15.294 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:15.295 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:15.548 INFO import - 86 @ 18 8
+2026-01-14 15:26:15.574 INFO import - 86 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\9\dublin_core.xml
+2026-01-14 15:26:15.575 INFO import - 86 @ 	Schema: dc Element: organization Qualifier: none Value: BlueRock Industrial Systems
+2026-01-14 15:26:15.576 INFO import - 86 @ 	Schema: dc Element: DocType Qualifier: none Value: Quotation
+2026-01-14 15:26:15.578 INFO import - 86 @ 	Schema: dc Element: DocNumber Qualifier: none Value: QT-2025-067
+2026-01-14 15:26:15.580 INFO import - 86 @ 	Schema: dc Element: VendorName Qualifier: none Value: RapidTools Supplies
+2026-01-14 15:26:15.582 INFO import - 86 @ 	Schema: dc Element: Material Qualifier: none Value: Cutting Tools
+2026-01-14 15:26:15.582 INFO import - 86 @ 	Schema: dc Element: Quantity Qualifier: none Value: 500
+2026-01-14 15:26:15.584 INFO import - 86 @ 	Schema: dc Element: UnitPrice Qualifier: none Value: 120
+2026-01-14 15:26:15.584 INFO import - 86 @ 	Schema: dc Element: TotalValue Qualifier: none Value: 60000
+2026-01-14 15:26:15.586 INFO import - 86 @ 	Schema: dc Element: Status Qualifier: none Value: Under Review
+2026-01-14 15:26:15.586 INFO import - 86 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-22
+2026-01-14 15:26:15.589 INFO import - 86 @ 	Schema: dc Element: PaymentTerms Qualifier: none Value: 30 Days
+2026-01-14 15:26:15.590 INFO import - 86 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\purchase.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\9\contents
+2026-01-14 15:26:15.865 INFO import - 86 @ 	Bitstream: Purchase-Order-9.pdf
+2026-01-14 15:26:15.925 INFO import - 86 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:26:15.926 INFO import - 86 @ Processing handle file: handle
+2026-01-14 15:26:15.926 WARNING import - 86 @ It appears there is no handle file -- generating one
+2026-01-14 15:26:16.152 INFO import - 86 @ 19 9
+2026-01-14 15:26:19.022 INFO import - 86 @ Started: 1768384565504
+2026-01-14 15:26:19.022 INFO import - 86 @ Ended: 1768384579021
+2026-01-14 15:26:19.022 INFO import - 86 @ Elapsed time: 13 secs (13517 msecs)
+2026-01-14 15:26:19.024 INFO import - 86 @ The script has completed

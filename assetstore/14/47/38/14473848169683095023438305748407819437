@@ -1,0 +1,288 @@
+2026-04-01 18:27:45.364 INFO import - 94 @ The script has started
+2026-04-01 18:27:45.369 INFO import - 94 @ Destination collections:
+2026-04-01 18:27:45.372 INFO import - 94 @ Owning Collection: workflow
+2026-04-01 18:27:47.055 ERROR import - 94 @ 'D:/techbets_manufacturing/dspace/imports' as defined by the key 'org.dspace.app.batchitemimport.work.dir' in dspace.cfg is not a valid directory
+2026-04-01 18:27:47.089 INFO import - 94 @ Extracting file: 1/828107.pdf
+2026-04-01 18:27:47.146 INFO import - 94 @ Extracting file: 1/contents
+2026-04-01 18:27:47.148 INFO import - 94 @ Extracting file: 1/dublin_core.xml
+2026-04-01 18:27:47.151 INFO import - 94 @ Extracting file: 1/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.154 INFO import - 94 @ Extracting file: 10/828108.pdf
+2026-04-01 18:27:47.203 INFO import - 94 @ Extracting file: 10/contents
+2026-04-01 18:27:47.205 INFO import - 94 @ Extracting file: 10/dublin_core.xml
+2026-04-01 18:27:47.207 INFO import - 94 @ Extracting file: 10/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.209 INFO import - 94 @ Extracting file: 11/828114.pdf
+2026-04-01 18:27:47.222 INFO import - 94 @ Extracting file: 11/contents
+2026-04-01 18:27:47.224 INFO import - 94 @ Extracting file: 11/dublin_core.xml
+2026-04-01 18:27:47.225 INFO import - 94 @ Extracting file: 11/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.226 INFO import - 94 @ Extracting file: 12/828103.pdf
+2026-04-01 18:27:47.275 INFO import - 94 @ Extracting file: 12/contents
+2026-04-01 18:27:47.277 INFO import - 94 @ Extracting file: 12/dublin_core.xml
+2026-04-01 18:27:47.278 INFO import - 94 @ Extracting file: 12/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.280 INFO import - 94 @ Extracting file: 13/828104.pdf
+2026-04-01 18:27:47.309 INFO import - 94 @ Extracting file: 13/contents
+2026-04-01 18:27:47.310 INFO import - 94 @ Extracting file: 13/dublin_core.xml
+2026-04-01 18:27:47.311 INFO import - 94 @ Extracting file: 13/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.311 INFO import - 94 @ Extracting file: 14/828105.pdf
+2026-04-01 18:27:47.356 INFO import - 94 @ Extracting file: 14/contents
+2026-04-01 18:27:47.358 INFO import - 94 @ Extracting file: 14/dublin_core.xml
+2026-04-01 18:27:47.359 INFO import - 94 @ Extracting file: 14/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.359 INFO import - 94 @ Extracting file: 15/828106.pdf
+2026-04-01 18:27:47.395 INFO import - 94 @ Extracting file: 15/contents
+2026-04-01 18:27:47.396 INFO import - 94 @ Extracting file: 15/dublin_core.xml
+2026-04-01 18:27:47.396 INFO import - 94 @ Extracting file: 15/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.397 INFO import - 94 @ Extracting file: 16/828115.pdf
+2026-04-01 18:27:47.406 INFO import - 94 @ Extracting file: 16/contents
+2026-04-01 18:27:47.408 INFO import - 94 @ Extracting file: 16/dublin_core.xml
+2026-04-01 18:27:47.409 INFO import - 94 @ Extracting file: 16/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.410 INFO import - 94 @ Extracting file: 17/828107.pdf
+2026-04-01 18:27:47.429 INFO import - 94 @ Extracting file: 17/contents
+2026-04-01 18:27:47.431 INFO import - 94 @ Extracting file: 17/dublin_core.xml
+2026-04-01 18:27:47.432 INFO import - 94 @ Extracting file: 17/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.433 INFO import - 94 @ Extracting file: 18/828108.pdf
+2026-04-01 18:27:47.451 INFO import - 94 @ Extracting file: 18/contents
+2026-04-01 18:27:47.452 INFO import - 94 @ Extracting file: 18/dublin_core.xml
+2026-04-01 18:27:47.454 INFO import - 94 @ Extracting file: 18/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.457 INFO import - 94 @ Extracting file: 19/828114.pdf
+2026-04-01 18:27:47.474 INFO import - 94 @ Extracting file: 19/contents
+2026-04-01 18:27:47.475 INFO import - 94 @ Extracting file: 19/dublin_core.xml
+2026-04-01 18:27:47.476 INFO import - 94 @ Extracting file: 19/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.477 INFO import - 94 @ Extracting file: 2/828108.pdf
+2026-04-01 18:27:47.498 INFO import - 94 @ Extracting file: 2/contents
+2026-04-01 18:27:47.499 INFO import - 94 @ Extracting file: 2/dublin_core.xml
+2026-04-01 18:27:47.500 INFO import - 94 @ Extracting file: 2/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.502 INFO import - 94 @ Extracting file: 20/828103.pdf
+2026-04-01 18:27:47.543 INFO import - 94 @ Extracting file: 20/contents
+2026-04-01 18:27:47.544 INFO import - 94 @ Extracting file: 20/dublin_core.xml
+2026-04-01 18:27:47.545 INFO import - 94 @ Extracting file: 20/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.546 INFO import - 94 @ Extracting file: 3/828114.pdf
+2026-04-01 18:27:47.559 INFO import - 94 @ Extracting file: 3/contents
+2026-04-01 18:27:47.561 INFO import - 94 @ Extracting file: 3/dublin_core.xml
+2026-04-01 18:27:47.562 INFO import - 94 @ Extracting file: 3/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.563 INFO import - 94 @ Extracting file: 4/828103.pdf
+2026-04-01 18:27:47.602 INFO import - 94 @ Extracting file: 4/contents
+2026-04-01 18:27:47.603 INFO import - 94 @ Extracting file: 4/dublin_core.xml
+2026-04-01 18:27:47.604 INFO import - 94 @ Extracting file: 4/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.605 INFO import - 94 @ Extracting file: 5/828104.pdf
+2026-04-01 18:27:47.644 INFO import - 94 @ Extracting file: 5/contents
+2026-04-01 18:27:47.645 INFO import - 94 @ Extracting file: 5/dublin_core.xml
+2026-04-01 18:27:47.646 INFO import - 94 @ Extracting file: 5/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.648 INFO import - 94 @ Extracting file: 6/828105.pdf
+2026-04-01 18:27:47.695 INFO import - 94 @ Extracting file: 6/contents
+2026-04-01 18:27:47.695 INFO import - 94 @ Extracting file: 6/dublin_core.xml
+2026-04-01 18:27:47.696 INFO import - 94 @ Extracting file: 6/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.697 INFO import - 94 @ Extracting file: 7/828106.pdf
+2026-04-01 18:27:47.733 INFO import - 94 @ Extracting file: 7/contents
+2026-04-01 18:27:47.736 INFO import - 94 @ Extracting file: 7/dublin_core.xml
+2026-04-01 18:27:47.738 INFO import - 94 @ Extracting file: 7/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.740 INFO import - 94 @ Extracting file: 8/828115.pdf
+2026-04-01 18:27:47.753 INFO import - 94 @ Extracting file: 8/contents
+2026-04-01 18:27:47.753 INFO import - 94 @ Extracting file: 8/dublin_core.xml
+2026-04-01 18:27:47.757 INFO import - 94 @ Extracting file: 8/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.758 INFO import - 94 @ Extracting file: 9/828107.pdf
+2026-04-01 18:27:47.782 INFO import - 94 @ Extracting file: 9/contents
+2026-04-01 18:27:47.783 INFO import - 94 @ Extracting file: 9/dublin_core.xml
+2026-04-01 18:27:47.784 INFO import - 94 @ Extracting file: 9/Thumbnail_TIT_01.jpg
+2026-04-01 18:27:47.965 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\1\dublin_core.xml
+2026-04-01 18:27:47.966 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1021
+2026-04-01 18:27:48.018 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-021
+2026-04-01 18:27:48.025 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Performance Appraisal
+2026-04-01 18:27:48.031 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Arjun Malhotra
+2026-04-01 18:27:48.037 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-01-12
+2026-04-01 18:27:48.045 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\1\contents
+2026-04-01 18:27:48.204 INFO import - 94 @ 	Bitstream: 828107.pdf
+2026-04-01 18:27:48.251 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:48.625 INFO import - 94 @ 0 1
+2026-04-01 18:27:48.637 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\10\dublin_core.xml
+2026-04-01 18:27:48.638 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1030
+2026-04-01 18:27:48.642 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-030
+2026-04-01 18:27:48.643 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Offer Letter
+2026-04-01 18:27:48.645 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Sahil Choudhary
+2026-04-01 18:27:48.647 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-05-22
+2026-04-01 18:27:48.649 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\10\contents
+2026-04-01 18:27:48.781 INFO import - 94 @ 	Bitstream: 828108.pdf
+2026-04-01 18:27:48.861 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:48.959 INFO import - 94 @ 1 10
+2026-04-01 18:27:48.971 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\11\dublin_core.xml
+2026-04-01 18:27:48.972 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1031
+2026-04-01 18:27:48.974 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-031
+2026-04-01 18:27:48.975 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Transfer Order
+2026-04-01 18:27:48.977 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Deepak Mishra
+2026-04-01 18:27:48.978 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-05-30
+2026-04-01 18:27:48.979 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\11\contents
+2026-04-01 18:27:49.089 INFO import - 94 @ 	Bitstream: 828114.pdf
+2026-04-01 18:27:49.145 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:49.255 INFO import - 94 @ 2 11
+2026-04-01 18:27:49.270 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\12\dublin_core.xml
+2026-04-01 18:27:49.273 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1032
+2026-04-01 18:27:49.275 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-032
+2026-04-01 18:27:49.277 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Offer Letter
+2026-04-01 18:27:49.278 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Pooja Nair
+2026-04-01 18:27:49.280 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-09-14
+2026-04-01 18:27:49.282 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\12\contents
+2026-04-01 18:27:49.394 INFO import - 94 @ 	Bitstream: 828103.pdf
+2026-04-01 18:27:49.441 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:49.521 INFO import - 94 @ 3 12
+2026-04-01 18:27:49.531 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\13\dublin_core.xml
+2026-04-01 18:27:49.532 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1033
+2026-04-01 18:27:49.533 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-033
+2026-04-01 18:27:49.534 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Appointment Letter
+2026-04-01 18:27:49.535 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Deepak Mishra
+2026-04-01 18:27:49.536 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-08-28
+2026-04-01 18:27:49.538 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\13\contents
+2026-04-01 18:27:49.619 INFO import - 94 @ 	Bitstream: 828104.pdf
+2026-04-01 18:27:49.668 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:49.751 INFO import - 94 @ 4 13
+2026-04-01 18:27:49.760 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\14\dublin_core.xml
+2026-04-01 18:27:49.761 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1034
+2026-04-01 18:27:49.761 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-034
+2026-04-01 18:27:49.764 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Promotion Letter
+2026-04-01 18:27:49.765 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Nitin Aggarwal
+2026-04-01 18:27:49.766 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-06-07
+2026-04-01 18:27:49.767 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\14\contents
+2026-04-01 18:27:49.889 INFO import - 94 @ 	Bitstream: 828105.pdf
+2026-04-01 18:27:49.933 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:50.012 INFO import - 94 @ 5 14
+2026-04-01 18:27:50.024 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\15\dublin_core.xml
+2026-04-01 18:27:50.024 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1035
+2026-04-01 18:27:50.026 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-035
+2026-04-01 18:27:50.027 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Resume
+2026-04-01 18:27:50.028 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Shreya Joshi
+2026-04-01 18:27:50.031 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-02-19
+2026-04-01 18:27:50.032 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\15\contents
+2026-04-01 18:27:50.133 INFO import - 94 @ 	Bitstream: 828106.pdf
+2026-04-01 18:27:50.174 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:50.246 INFO import - 94 @ 6 15
+2026-04-01 18:27:50.255 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\16\dublin_core.xml
+2026-04-01 18:27:50.256 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1036
+2026-04-01 18:27:50.257 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-036
+2026-04-01 18:27:50.258 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Offer Letter
+2026-04-01 18:27:50.259 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Ankit Bansal
+2026-04-01 18:27:50.261 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-02-02
+2026-04-01 18:27:50.262 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\16\contents
+2026-04-01 18:27:50.338 INFO import - 94 @ 	Bitstream: 828115.pdf
+2026-04-01 18:27:50.382 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:50.459 INFO import - 94 @ 7 16
+2026-04-01 18:27:50.468 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\17\dublin_core.xml
+2026-04-01 18:27:50.469 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1037
+2026-04-01 18:27:50.471 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-037
+2026-04-01 18:27:50.473 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Appointment Letter
+2026-04-01 18:27:50.475 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Pooja Nair
+2026-04-01 18:27:50.476 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-06-11
+2026-04-01 18:27:50.477 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\17\contents
+2026-04-01 18:27:50.553 INFO import - 94 @ 	Bitstream: 828107.pdf
+2026-04-01 18:27:50.594 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:50.666 INFO import - 94 @ 8 17
+2026-04-01 18:27:50.678 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\18\dublin_core.xml
+2026-04-01 18:27:50.679 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1038
+2026-04-01 18:27:50.679 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-038
+2026-04-01 18:27:50.681 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Payslip
+2026-04-01 18:27:50.683 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Pooja Nair
+2026-04-01 18:27:50.685 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-03-24
+2026-04-01 18:27:50.686 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\18\contents
+2026-04-01 18:27:50.758 INFO import - 94 @ 	Bitstream: 828108.pdf
+2026-04-01 18:27:50.803 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:50.896 INFO import - 94 @ 9 18
+2026-04-01 18:27:50.905 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\19\dublin_core.xml
+2026-04-01 18:27:50.905 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1039
+2026-04-01 18:27:50.907 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-039
+2026-04-01 18:27:50.908 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Resume
+2026-04-01 18:27:50.909 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Shreya Joshi
+2026-04-01 18:27:50.911 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-03-06
+2026-04-01 18:27:50.911 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\19\contents
+2026-04-01 18:27:50.984 INFO import - 94 @ 	Bitstream: 828114.pdf
+2026-04-01 18:27:51.040 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:51.138 INFO import - 94 @ 10 19
+2026-04-01 18:27:51.171 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\2\dublin_core.xml
+2026-04-01 18:27:51.172 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1022
+2026-04-01 18:27:51.173 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-022
+2026-04-01 18:27:51.174 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Training Certificate
+2026-04-01 18:27:51.175 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Rakesh Iyer
+2026-04-01 18:27:51.178 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-02-18
+2026-04-01 18:27:51.179 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\2\contents
+2026-04-01 18:27:51.248 INFO import - 94 @ 	Bitstream: 828108.pdf
+2026-04-01 18:27:51.283 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:51.357 INFO import - 94 @ 11 2
+2026-04-01 18:27:51.368 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\20\dublin_core.xml
+2026-04-01 18:27:51.369 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1040
+2026-04-01 18:27:51.371 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-040
+2026-04-01 18:27:51.373 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Offer Letter
+2026-04-01 18:27:51.373 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Shreya Joshi
+2026-04-01 18:27:51.374 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-04-17
+2026-04-01 18:27:51.376 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\20\contents
+2026-04-01 18:27:51.461 INFO import - 94 @ 	Bitstream: 828103.pdf
+2026-04-01 18:27:51.501 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:51.571 INFO import - 94 @ 12 20
+2026-04-01 18:27:51.581 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\3\dublin_core.xml
+2026-04-01 18:27:51.581 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1023
+2026-04-01 18:27:51.582 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-023
+2026-04-01 18:27:51.583 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Warning Letter
+2026-04-01 18:27:51.584 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Sahil Choudhary
+2026-04-01 18:27:51.584 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-07-05
+2026-04-01 18:27:51.587 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\3\contents
+2026-04-01 18:27:51.666 INFO import - 94 @ 	Bitstream: 828114.pdf
+2026-04-01 18:27:51.707 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:51.784 INFO import - 94 @ 13 3
+2026-04-01 18:27:51.796 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\4\dublin_core.xml
+2026-04-01 18:27:51.797 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1024
+2026-04-01 18:27:51.798 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-024
+2026-04-01 18:27:51.801 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Payslip
+2026-04-01 18:27:51.803 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Sahil Choudhary
+2026-04-01 18:27:51.805 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-03-09
+2026-04-01 18:27:51.806 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\4\contents
+2026-04-01 18:27:51.886 INFO import - 94 @ 	Bitstream: 828103.pdf
+2026-04-01 18:27:51.922 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:52.003 INFO import - 94 @ 14 4
+2026-04-01 18:27:52.011 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\5\dublin_core.xml
+2026-04-01 18:27:52.013 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1025
+2026-04-01 18:27:52.014 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-025
+2026-04-01 18:27:52.015 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Performance Appraisal
+2026-04-01 18:27:52.016 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Manoj Kulkarni
+2026-04-01 18:27:52.016 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-04-27
+2026-04-01 18:27:52.017 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\5\contents
+2026-04-01 18:27:52.097 INFO import - 94 @ 	Bitstream: 828104.pdf
+2026-04-01 18:27:52.132 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:52.196 INFO import - 94 @ 15 5
+2026-04-01 18:27:52.205 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\6\dublin_core.xml
+2026-04-01 18:27:52.205 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1026
+2026-04-01 18:27:52.206 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-026
+2026-04-01 18:27:52.207 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Appointment Letter
+2026-04-01 18:27:52.208 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Ankit Bansal
+2026-04-01 18:27:52.209 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-05-15
+2026-04-01 18:27:52.210 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\6\contents
+2026-04-01 18:27:52.309 INFO import - 94 @ 	Bitstream: 828105.pdf
+2026-04-01 18:27:52.345 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:52.418 INFO import - 94 @ 16 6
+2026-04-01 18:27:52.426 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\7\dublin_core.xml
+2026-04-01 18:27:52.427 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1027
+2026-04-01 18:27:52.428 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-027
+2026-04-01 18:27:52.429 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Promotion Letter
+2026-04-01 18:27:52.429 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Pooja Nair
+2026-04-01 18:27:52.431 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-08-21
+2026-04-01 18:27:52.431 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\7\contents
+2026-04-01 18:27:52.666 INFO import - 94 @ 	Bitstream: 828106.pdf
+2026-04-01 18:27:52.868 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:53.263 INFO import - 94 @ 17 7
+2026-04-01 18:27:53.274 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\8\dublin_core.xml
+2026-04-01 18:27:53.274 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1028
+2026-04-01 18:27:53.275 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-028
+2026-04-01 18:27:53.276 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Payslip
+2026-04-01 18:27:53.277 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Manoj Kulkarni
+2026-04-01 18:27:53.278 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-07-10
+2026-04-01 18:27:53.279 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\8\contents
+2026-04-01 18:27:53.357 INFO import - 94 @ 	Bitstream: 828115.pdf
+2026-04-01 18:27:53.396 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:53.489 INFO import - 94 @ 18 8
+2026-04-01 18:27:53.499 INFO import - 94 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\9\dublin_core.xml
+2026-04-01 18:27:53.499 INFO import - 94 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1029
+2026-04-01 18:27:53.502 INFO import - 94 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-029
+2026-04-01 18:27:53.503 INFO import - 94 @ 	Schema: dc Element: DocType Qualifier: none Value: Appointment Letter
+2026-04-01 18:27:53.504 INFO import - 94 @ 	Schema: dc Element: EmpName Qualifier: none Value: Kavita Rao
+2026-04-01 18:27:53.505 INFO import - 94 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-06-25
+2026-04-01 18:27:53.507 INFO import - 94 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\9\contents
+2026-04-01 18:27:53.593 INFO import - 94 @ 	Bitstream: 828107.pdf
+2026-04-01 18:27:53.639 INFO import - 94 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-04-01 18:27:53.738 INFO import - 94 @ 19 9
+2026-04-01 18:28:05.217 INFO import - 94 @ Started: 1775048265365
+2026-04-01 18:28:05.218 INFO import - 94 @ Ended: 1775048285215
+2026-04-01 18:28:05.220 INFO import - 94 @ Elapsed time: 19 secs (19850 msecs)
+2026-04-01 18:28:05.222 INFO import - 94 @ The script has completed

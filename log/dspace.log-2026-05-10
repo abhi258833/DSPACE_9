@@ -1,0 +1,21 @@
+2026-05-10 19:56:42,186 INFO  unknown unknown org.dspace.app.sitemap.GenerateSitemaps @ anonymous::write_sitemap:type=html,num_files=0,communities=0,collections=0,items=0
+2026-05-10 19:56:42,199 INFO  unknown unknown org.dspace.app.sitemap.GenerateSitemaps @ anonymous::write_sitemap:type=html,num_files=0,communities=0,collections=0,items=0
+2026-05-10 20:20:29,717 INFO  unknown 46b49b07-2c2d-4392-bc7a-59bf1a811f25 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/webjars/urijs/src/URI.min.js] originated from http://localhost:8080/server/
+2026-05-10 20:20:29,717 INFO  unknown d860b80f-101e-4f02-8517-31af65aae3ce org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/webjars/jquery/dist/jquery.min.js] originated from http://localhost:8080/server/
+2026-05-10 20:20:29,717 INFO  unknown 028c0180-80bf-4ff6-a49c-b78792f8725b org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/webjars/bootstrap/dist/css/bootstrap.min.css] originated from http://localhost:8080/server/
+2026-05-10 20:20:29,717 INFO  unknown 7b0fdf89-26b0-4b1c-9d43-b24a09c0fe57 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/webjars/bootstrap/dist/js/bootstrap.min.js] originated from http://localhost:8080/server/
+2026-05-10 20:20:29,717 INFO  unknown 3edd01fd-45eb-4d2f-980f-903afafd04c6 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/webjars/json-editor__json-editor/2.15.1/dist/jsoneditor.js] originated from http://localhost:8080/server/
+2026-05-10 20:20:29,810 INFO  unknown eb3200dd-d860-4605-a389-e0b84591653d org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api] originated from http://localhost:8080/server/
+2026-05-10 20:21:13,852 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.MetadataSchema' removed from EhcacheManager.
+2026-05-10 20:21:13,855 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'default-query-results-region' removed from EhcacheManager.
+2026-05-10 20:21:13,855 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.MetadataField' removed from EhcacheManager.
+2026-05-10 20:21:13,856 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.alerts.SystemWideAlert' removed from EhcacheManager.
+2026-05-10 20:21:13,889 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.Community' removed from EhcacheManager.
+2026-05-10 20:21:13,889 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'default-update-timestamps-region' removed from EhcacheManager.
+2026-05-10 20:21:13,890 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.Collection' removed from EhcacheManager.
+2026-05-10 20:21:13,890 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.Site' removed from EhcacheManager.
+2026-05-10 20:21:13,890 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.eperson.EPerson' removed from EhcacheManager.
+2026-05-10 20:21:13,890 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.eperson.Group' removed from EhcacheManager.
+2026-05-10 20:21:13,969 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'sherpa.searchByJournalISSN' removed from EhcacheManager.
+2026-05-10 20:21:13,982 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'manifests' removed from EhcacheManager.
+2026-05-10 20:21:13,984 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'canvasdimensions' removed from EhcacheManager.

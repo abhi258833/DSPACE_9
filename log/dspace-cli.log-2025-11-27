@@ -1,0 +1,421 @@
+2025-11-27 14:57:57,986 INFO  unknown unknown org.apache.commons.beanutils.FluentPropertyBeanIntrospector @ Error when creating PropertyDescriptor for public final void org.apache.commons.configuration2.AbstractConfiguration.setProperty(java.lang.String,java.lang.Object)! Ignoring this property.
+2025-11-27 14:57:58,304 INFO  unknown unknown org.apache.commons.beanutils.FluentPropertyBeanIntrospector @ Error when creating PropertyDescriptor for public final void org.apache.commons.configuration2.AbstractConfiguration.setProperty(java.lang.String,java.lang.Object)! Ignoring this property.
+2025-11-27 14:57:58,327 INFO  unknown unknown org.apache.commons.beanutils.FluentPropertyBeanIntrospector @ Error when creating PropertyDescriptor for public final void org.apache.commons.configuration2.AbstractConfiguration.setProperty(java.lang.String,java.lang.Object)! Ignoring this property.
+2025-11-27 14:57:58,331 INFO  unknown unknown org.apache.commons.beanutils.FluentPropertyBeanIntrospector @ Error when creating PropertyDescriptor for public final void org.apache.commons.configuration2.AbstractConfiguration.setProperty(java.lang.String,java.lang.Object)! Ignoring this property.
+2025-11-27 14:57:58,334 INFO  unknown unknown org.apache.commons.beanutils.FluentPropertyBeanIntrospector @ Error when creating PropertyDescriptor for public final void org.apache.commons.configuration2.AbstractConfiguration.setProperty(java.lang.String,java.lang.Object)! Ignoring this property.
+2025-11-27 14:57:58,337 INFO  unknown unknown org.apache.commons.beanutils.FluentPropertyBeanIntrospector @ Error when creating PropertyDescriptor for public java.lang.Object org.apache.commons.configuration2.builder.FileBasedBuilderParametersImpl.setURL(java.net.URL,org.apache.commons.configuration2.io.URLConnectionOptions)! Ignoring this property.
+2025-11-27 14:57:58,338 INFO  unknown unknown org.apache.commons.beanutils.FluentPropertyBeanIntrospector @ Error when creating PropertyDescriptor for public org.apache.commons.configuration2.builder.FileBasedBuilderParametersImpl org.apache.commons.configuration2.builder.FileBasedBuilderParametersImpl.setURL(java.net.URL,org.apache.commons.configuration2.io.URLConnectionOptions)! Ignoring this property.
+2025-11-27 14:57:58,345 INFO  unknown unknown org.apache.commons.beanutils.FluentPropertyBeanIntrospector @ Error when creating PropertyDescriptor for public final void org.apache.commons.configuration2.AbstractConfiguration.setProperty(java.lang.String,java.lang.Object)! Ignoring this property.
+2025-11-27 14:57:59,357 INFO  unknown unknown org.springframework.beans.factory.support.DefaultListableBeanFactory @ Overriding bean definition for bean 'maxRetry' with an equivalent definition: replacing [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\ads-integration.xml]] with [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\arxiv-integration.xml]]
+2025-11-27 14:57:59,447 INFO  unknown unknown org.springframework.beans.factory.support.DefaultListableBeanFactory @ Overriding bean definition for bean 'maxRetry' with an equivalent definition: replacing [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\arxiv-integration.xml]] with [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\cinii-integration.xml]]
+2025-11-27 14:57:59,526 INFO  unknown unknown org.springframework.beans.factory.support.DefaultListableBeanFactory @ Overriding bean definition for bean 'maxRetry' with an equivalent definition: replacing [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\cinii-integration.xml]] with [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\crossref-integration.xml]]
+2025-11-27 14:57:59,620 INFO  unknown unknown org.springframework.beans.factory.support.DefaultListableBeanFactory @ Overriding bean definition for bean 'maxRetry' with an equivalent definition: replacing [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\crossref-integration.xml]] with [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\epo-integration.xml]]
+2025-11-27 14:57:59,688 INFO  unknown unknown org.springframework.beans.factory.support.DefaultListableBeanFactory @ Overriding bean definition for bean 'maxRetry' with an equivalent definition: replacing [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\epo-integration.xml]] with [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\openaire-integration.xml]]
+2025-11-27 14:57:59,722 INFO  unknown unknown org.springframework.beans.factory.support.DefaultListableBeanFactory @ Overriding bean definition for bean 'maxRetry' with a different definition: replacing [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\openaire-integration.xml]] with [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\pubmed-integration.xml]]
+2025-11-27 14:57:59,732 INFO  unknown unknown org.springframework.beans.factory.support.DefaultListableBeanFactory @ Overriding bean definition for bean 'maxRetry' with a different definition: replacing [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\pubmed-integration.xml]] with [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\pubmedeurope-integration.xml]]
+2025-11-27 14:57:59,801 INFO  unknown unknown org.springframework.beans.factory.support.DefaultListableBeanFactory @ Overriding bean definition for bean 'maxRetry' with an equivalent definition: replacing [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\pubmedeurope-integration.xml]] with [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\scopus-integration.xml]]
+2025-11-27 14:57:59,815 INFO  unknown unknown org.springframework.beans.factory.support.DefaultListableBeanFactory @ Overriding bean definition for bean 'org.dspace.app.sherpa.submit.SHERPASubmitConfigurationService' with a different definition: replacing [Generic bean: class=org.dspace.app.sherpa.submit.SHERPASubmitConfigurationService; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in URL [jar:file:/D:/techbets_manufacturing/dspace/lib/dspace-api-8.1.jar!/spring/spring-dspace-addon-sherpa-services.xml]] with [Generic bean: class=org.dspace.app.sherpa.submit.SHERPASubmitConfigurationService; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\sherpa.xml]]
+2025-11-27 14:57:59,816 INFO  unknown unknown org.springframework.beans.factory.support.DefaultListableBeanFactory @ Overriding bean definition for bean 'org.dspace.app.sherpa.SHERPAService' with an equivalent definition: replacing [Generic bean: class=org.dspace.app.sherpa.SHERPAService; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in URL [jar:file:/D:/techbets_manufacturing/dspace/lib/dspace-api-8.1.jar!/spring/spring-dspace-addon-sherpa-services.xml]] with [Generic bean: class=org.dspace.app.sherpa.SHERPAService; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\sherpa.xml]]
+2025-11-27 14:57:59,875 INFO  unknown unknown org.springframework.beans.factory.support.DefaultListableBeanFactory @ Overriding bean definition for bean 'maxRetry' with an equivalent definition: replacing [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\scopus-integration.xml]] with [Generic bean: class=java.lang.Integer; scope=; abstract=false; lazyInit=false; autowireMode=0; dependencyCheck=0; autowireCandidate=false; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\techbets_manufacturing\dspace\config\spring\api\vufind-integration.xml]]
+2025-11-27 14:58:01,477 INFO  unknown unknown org.ehcache.shadow.org.terracotta.offheapstore.paging.UpfrontAllocatingPageSource @ Allocating 4MB in chunks
+2025-11-27 14:58:01,500 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'sherpa.searchByJournalISSN' created in EhcacheManager.
+2025-11-27 14:58:01,504 INFO  unknown unknown org.ehcache.shadow.org.terracotta.offheapstore.paging.UpfrontAllocatingPageSource @ Allocating 10.0MB in chunks
+2025-11-27 14:58:01,507 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'manifests' created in EhcacheManager.
+2025-11-27 14:58:01,511 INFO  unknown unknown org.ehcache.shadow.org.terracotta.offheapstore.paging.UpfrontAllocatingPageSource @ Allocating 4MB in chunks
+2025-11-27 14:58:01,514 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'canvasdimensions' created in EhcacheManager.
+2025-11-27 14:58:01,606 INFO  unknown unknown org.ehcache.jsr107.Eh107CacheManager @ Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file.D.%5Ctechbets_manufacturing%5Cdspace/config/ehcache.xml,Cache=sherpa.searchByJournalISSN
+2025-11-27 14:58:01,608 INFO  unknown unknown org.ehcache.jsr107.Eh107CacheManager @ Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file.D.%5Ctechbets_manufacturing%5Cdspace/config/ehcache.xml,Cache=manifests
+2025-11-27 14:58:01,608 INFO  unknown unknown org.ehcache.jsr107.Eh107CacheManager @ Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file.D.%5Ctechbets_manufacturing%5Cdspace/config/ehcache.xml,Cache=canvasdimensions
+2025-11-27 14:58:01,725 INFO  unknown unknown org.eclipse.jetty.util.log @ Logging initialized @22625ms to org.eclipse.jetty.util.log.Slf4jLog
+2025-11-27 14:58:01,878 INFO  unknown unknown org.dspace.importer.external.service.ImportService @ Loading 7 import sources.
+2025-11-27 14:58:02,994 INFO  unknown unknown org.hibernate.Version @ HHH000412: Hibernate ORM core version 6.4.8.Final
+2025-11-27 14:58:03,425 INFO  unknown unknown org.hibernate.cache.internal.RegionFactoryInitiator @ HHH000025: Second-level cache region factory [org.hibernate.cache.jcache.internal.JCacheRegionFactory]
+2025-11-27 14:58:05,124 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.MetadataSchema' created in EhcacheManager.
+2025-11-27 14:58:05,124 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'default-query-results-region' created in EhcacheManager.
+2025-11-27 14:58:05,125 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.MetadataField' created in EhcacheManager.
+2025-11-27 14:58:05,126 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.Site' created in EhcacheManager.
+2025-11-27 14:58:05,128 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.eperson.EPerson' created in EhcacheManager.
+2025-11-27 14:58:05,128 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.Community' created in EhcacheManager.
+2025-11-27 14:58:05,130 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'default-update-timestamps-region' created in EhcacheManager.
+2025-11-27 14:58:05,131 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.Collection' created in EhcacheManager.
+2025-11-27 14:58:05,131 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.eperson.Group' created in EhcacheManager.
+2025-11-27 14:58:05,135 INFO  unknown unknown org.ehcache.jsr107.Eh107CacheManager @ Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file.D./techbets_manufacturing/dspace/config/hibernate-ehcache-config.xml,Cache=org.dspace.content.MetadataSchema
+2025-11-27 14:58:05,136 INFO  unknown unknown org.ehcache.jsr107.Eh107CacheManager @ Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file.D./techbets_manufacturing/dspace/config/hibernate-ehcache-config.xml,Cache=default-query-results-region
+2025-11-27 14:58:05,136 INFO  unknown unknown org.ehcache.jsr107.Eh107CacheManager @ Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file.D./techbets_manufacturing/dspace/config/hibernate-ehcache-config.xml,Cache=org.dspace.content.MetadataField
+2025-11-27 14:58:05,137 INFO  unknown unknown org.ehcache.jsr107.Eh107CacheManager @ Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file.D./techbets_manufacturing/dspace/config/hibernate-ehcache-config.xml,Cache=org.dspace.content.Site
+2025-11-27 14:58:05,137 INFO  unknown unknown org.ehcache.jsr107.Eh107CacheManager @ Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file.D./techbets_manufacturing/dspace/config/hibernate-ehcache-config.xml,Cache=org.dspace.eperson.EPerson
+2025-11-27 14:58:05,137 INFO  unknown unknown org.ehcache.jsr107.Eh107CacheManager @ Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file.D./techbets_manufacturing/dspace/config/hibernate-ehcache-config.xml,Cache=org.dspace.content.Community
+2025-11-27 14:58:05,137 INFO  unknown unknown org.ehcache.jsr107.Eh107CacheManager @ Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file.D./techbets_manufacturing/dspace/config/hibernate-ehcache-config.xml,Cache=default-update-timestamps-region
+2025-11-27 14:58:05,139 INFO  unknown unknown org.ehcache.jsr107.Eh107CacheManager @ Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file.D./techbets_manufacturing/dspace/config/hibernate-ehcache-config.xml,Cache=org.dspace.content.Collection
+2025-11-27 14:58:05,139 INFO  unknown unknown org.ehcache.jsr107.Eh107CacheManager @ Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file.D./techbets_manufacturing/dspace/config/hibernate-ehcache-config.xml,Cache=org.dspace.eperson.Group
+2025-11-27 14:58:05,172 INFO  unknown unknown org.hibernate.validator.internal.util.Version @ HV000001: Hibernate Validator 8.0.1.Final
+2025-11-27 14:58:05,214 WARN  unknown unknown org.hibernate.orm.cache @ HHH90001006: Missing cache[org.dspace.alerts.SystemWideAlert] was created on-the-fly. The created cache will use a provider-specific default configuration: make sure you defined one. You can disable this warning by setting 'hibernate.javax.cache.missing_cache_strategy' to 'create'.
+2025-11-27 14:58:05,215 INFO  unknown unknown org.ehcache.jsr107.ConfigurationMerger @ Configuration of cache org.dspace.alerts.SystemWideAlert will be supplemented by template default
+2025-11-27 14:58:05,216 INFO  unknown unknown org.ehcache.jsr107.ConfigurationMerger @ Cache org.dspace.alerts.SystemWideAlert will use expiry configuration from template default
+2025-11-27 14:58:05,219 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.alerts.SystemWideAlert' created in EhcacheManager.
+2025-11-27 14:58:06,890 INFO  unknown unknown org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor @ Autowired annotation should only be used on methods with parameters: public java.lang.String org.dspace.storage.bitstore.S3BitStoreService.getBucketName()
+2025-11-27 14:58:07,334 INFO  unknown unknown org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor @ Autowired annotation is not supported on static methods: public static void org.dspace.rdf.storage.DOIURIGenerator.setFallback(org.dspace.rdf.storage.URIGenerator)
+2025-11-27 14:58:07,335 INFO  unknown unknown org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor @ Autowired annotation is not supported on static methods: public static void org.dspace.rdf.storage.DOIHandleURIGenerator.setFallback(org.dspace.rdf.storage.URIGenerator)
+2025-11-27 14:58:07,335 INFO  unknown unknown org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor @ Autowired annotation is not supported on static methods: public static void org.dspace.rdf.storage.DOIURIGenerator.setFallback(org.dspace.rdf.storage.URIGenerator)
+2025-11-27 14:58:07,649 INFO  unknown unknown org.dspace.storage.rdbms.DatabaseUtils @ Loading Flyway DB migrations from: classpath:org/dspace/storage/rdbms/sqlmigration/postgres, classpath:org/dspace/storage/rdbms/migration, classpath:org/dspace/storage/rdbms/xmlworkflow
+2025-11-27 14:58:07,852 INFO  unknown unknown org.flywaydb.core.internal.resource.ResourceNameValidator @ 9 SQL migrations were detected but not run because they did not follow the filename convention.
+2025-11-27 14:58:07,852 INFO  unknown unknown org.flywaydb.core.internal.resource.ResourceNameValidator @ Set 'validateMigrationNaming' to true to fail fast and see a list of the invalid file names.
+2025-11-27 14:58:07,859 INFO  unknown unknown org.flywaydb.core.FlywayExecutor @ Database: jdbc:postgresql://localhost:5432/healthtechbets (PostgreSQL 14.17)
+2025-11-27 14:58:08,071 INFO  unknown unknown org.flywaydb.core.internal.resource.ResourceNameValidator @ 9 SQL migrations were detected but not run because they did not follow the filename convention.
+2025-11-27 14:58:08,071 INFO  unknown unknown org.flywaydb.core.internal.resource.ResourceNameValidator @ Set 'validateMigrationNaming' to true to fail fast and see a list of the invalid file names.
+2025-11-27 14:58:08,115 INFO  unknown unknown org.dspace.storage.rdbms.DatabaseUtils @ DSpace database schema is up to date
+2025-11-27 14:58:08,129 INFO  unknown unknown org.dspace.event.EventServiceImpl @ EventService dispatcher pool initialized
+2025-11-27 14:58:08,192 INFO  unknown unknown org.dspace.scripts.handler.impl.CommandLineDSpaceRunnableHandler @ (Re)building index from scratch.
+2025-11-27 14:58:09,095 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Collection-e77ee90d-1cd8-4a71-8a16-10183bbcb00a
+2025-11-27 14:58:09,134 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Collection-3bde0ce9-13c7-4a33-a12a-25f608831c53
+2025-11-27 14:58:09,158 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Collection-16c53e6a-1b1c-4960-ac56-7760198bc436
+2025-11-27 14:58:09,175 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Collection-c5cd32ed-9ac9-403d-bccc-c2858733711a
+2025-11-27 14:58:09,194 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Community-81c7dfea-12ea-4cb2-b4af-f11a046656d8
+2025-11-27 14:58:09,294 INFO  unknown unknown org.dspace.service.impl.ClientInfoServiceImpl @ Trusted proxies (configure via 'proxies.trusted.ipranges'): 127.0.0.1-127.0.0.1, 127.0.0.1-127.0.0.1
+2025-11-27 14:58:09,534 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-054cdd0d-26ad-4794-805b-186c8aa662aa
+2025-11-27 14:58:09,596 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-0f42996b-d1d0-4304-ab1d-70a0ef14f291
+2025-11-27 14:58:09,644 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-13484e83-242f-4d35-b655-0ebb7d33470f
+2025-11-27 14:58:09,698 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-1b0f0483-997c-4bca-b9bc-06746eb18fe0
+2025-11-27 14:58:09,746 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-523bcb02-fcf2-40b0-a474-ec68b2f591e5
+2025-11-27 14:58:09,802 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-62b3f87a-a822-43c9-b562-441ff18f83d1
+2025-11-27 14:58:09,849 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-6caa5fc2-1ae7-437c-82cf-f58515689180
+2025-11-27 14:58:09,924 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-7916e29c-e5ab-4eb9-9156-c829e94d9c62
+2025-11-27 14:58:10,000 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-84b11bdd-6c05-4f7b-bafc-49126088b85e
+2025-11-27 14:58:10,054 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-8f30a91d-15ad-4b1f-a7c7-5ef85bfb5286
+2025-11-27 14:58:10,105 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-9c13edbc-b740-4a49-a13b-e043ea901b54
+2025-11-27 14:58:10,141 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-a398c229-15fb-4682-afd1-63b6d7a4360c
+2025-11-27 14:58:10,185 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-b0e488ef-6bb5-4caa-a3bf-b919fedc30da
+2025-11-27 14:58:10,232 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-cca44905-ff7f-4060-b1b6-21970f3afad1
+2025-11-27 14:58:10,282 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:Item-d18a00bd-f448-4173-b1d6-43d665784b9c
+2025-11-27 14:58:10,355 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1040
+2025-11-27 14:58:10,393 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1041
+2025-11-27 14:58:10,431 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1042
+2025-11-27 14:58:10,471 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1043
+2025-11-27 14:58:10,513 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1044
+2025-11-27 14:58:10,558 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1045
+2025-11-27 14:58:10,588 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1046
+2025-11-27 14:58:10,627 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1047
+2025-11-27 14:58:10,658 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1048
+2025-11-27 14:58:10,702 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1049
+2025-11-27 14:58:10,727 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1050
+2025-11-27 14:58:10,753 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1051
+2025-11-27 14:58:10,774 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1052
+2025-11-27 14:58:10,797 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1053
+2025-11-27 14:58:10,823 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1054
+2025-11-27 14:58:10,859 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1055
+2025-11-27 14:58:10,887 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1056
+2025-11-27 14:58:10,913 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1057
+2025-11-27 14:58:10,934 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1058
+2025-11-27 14:58:10,952 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1059
+2025-11-27 14:58:10,971 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1060
+2025-11-27 14:58:10,997 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1061
+2025-11-27 14:58:11,021 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1062
+2025-11-27 14:58:11,047 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1064
+2025-11-27 14:58:11,075 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1065
+2025-11-27 14:58:11,101 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1066
+2025-11-27 14:58:11,121 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1067
+2025-11-27 14:58:11,144 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1068
+2025-11-27 14:58:11,168 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1069
+2025-11-27 14:58:11,193 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1070
+2025-11-27 14:58:11,217 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1071
+2025-11-27 14:58:11,245 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1072
+2025-11-27 14:58:11,268 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1073
+2025-11-27 14:58:11,288 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1074
+2025-11-27 14:58:11,305 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1075
+2025-11-27 14:58:11,325 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1076
+2025-11-27 14:58:11,339 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1077
+2025-11-27 14:58:11,360 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1078
+2025-11-27 14:58:11,373 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1079
+2025-11-27 14:58:11,399 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1080
+2025-11-27 14:58:11,413 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1081
+2025-11-27 14:58:11,425 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1082
+2025-11-27 14:58:11,437 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1083
+2025-11-27 14:58:11,452 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1084
+2025-11-27 14:58:11,463 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1085
+2025-11-27 14:58:11,477 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1087
+2025-11-27 14:58:11,495 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1088
+2025-11-27 14:58:11,512 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1089
+2025-11-27 14:58:11,531 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1090
+2025-11-27 14:58:11,548 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1092
+2025-11-27 14:58:11,562 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1093
+2025-11-27 14:58:11,574 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1095
+2025-11-27 14:58:11,587 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1096
+2025-11-27 14:58:11,602 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1148
+2025-11-27 14:58:11,619 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:WorkspaceItem-1149
+2025-11-27 14:58:11,650 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-264
+2025-11-27 14:58:11,659 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-265
+2025-11-27 14:58:11,663 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-263
+2025-11-27 14:58:11,667 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-223
+2025-11-27 14:58:11,670 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-218
+2025-11-27 14:58:11,676 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-222
+2025-11-27 14:58:11,680 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-219
+2025-11-27 14:58:11,684 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-220
+2025-11-27 14:58:11,689 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-238
+2025-11-27 14:58:11,693 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-272
+2025-11-27 14:58:11,697 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-271
+2025-11-27 14:58:11,702 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-273
+2025-11-27 14:58:11,705 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-239
+2025-11-27 14:58:11,708 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-328
+2025-11-27 14:58:11,712 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-282
+2025-11-27 14:58:11,715 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-266
+2025-11-27 14:58:11,719 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-10
+2025-11-27 14:58:11,723 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-267
+2025-11-27 14:58:11,727 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-11
+2025-11-27 14:58:11,731 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-13
+2025-11-27 14:58:11,735 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-8
+2025-11-27 14:58:11,739 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-284
+2025-11-27 14:58:11,745 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-14
+2025-11-27 14:58:11,748 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-15
+2025-11-27 14:58:11,753 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-16
+2025-11-27 14:58:11,758 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-18
+2025-11-27 14:58:11,762 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-19
+2025-11-27 14:58:11,766 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-20
+2025-11-27 14:58:11,770 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-21
+2025-11-27 14:58:11,773 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-22
+2025-11-27 14:58:11,777 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-23
+2025-11-27 14:58:11,782 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-133
+2025-11-27 14:58:11,786 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-17
+2025-11-27 14:58:11,789 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-36
+2025-11-27 14:58:11,795 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-37
+2025-11-27 14:58:11,799 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-38
+2025-11-27 14:58:11,804 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-39
+2025-11-27 14:58:11,808 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-40
+2025-11-27 14:58:11,812 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-41
+2025-11-27 14:58:11,816 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-134
+2025-11-27 14:58:11,818 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-35
+2025-11-27 14:58:11,823 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-314
+2025-11-27 14:58:11,828 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-313
+2025-11-27 14:58:11,832 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-330
+2025-11-27 14:58:11,836 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-311
+2025-11-27 14:58:11,840 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-308
+2025-11-27 14:58:11,844 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-310
+2025-11-27 14:58:11,849 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-43
+2025-11-27 14:58:11,853 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-44
+2025-11-27 14:58:11,858 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-45
+2025-11-27 14:58:11,863 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-316
+2025-11-27 14:58:11,867 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-25
+2025-11-27 14:58:11,874 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-32
+2025-11-27 14:58:11,878 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-26
+2025-11-27 14:58:11,884 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-27
+2025-11-27 14:58:11,887 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-30
+2025-11-27 14:58:11,892 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-28
+2025-11-27 14:58:11,895 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-31
+2025-11-27 14:58:11,900 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-33
+2025-11-27 14:58:11,906 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-29
+2025-11-27 14:58:11,911 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-135
+2025-11-27 14:58:11,914 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-34
+2025-11-27 14:58:11,921 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-24
+2025-11-27 14:58:11,924 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-329
+2025-11-27 14:58:11,929 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-287
+2025-11-27 14:58:11,934 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-47
+2025-11-27 14:58:11,945 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-136
+2025-11-27 14:58:11,949 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-46
+2025-11-27 14:58:11,953 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-312
+2025-11-27 14:58:11,958 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-294
+2025-11-27 14:58:11,962 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-306
+2025-11-27 14:58:11,967 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-288
+2025-11-27 14:58:11,969 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-309
+2025-11-27 14:58:11,974 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-5
+2025-11-27 14:58:11,978 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-48
+2025-11-27 14:58:11,984 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-53
+2025-11-27 14:58:11,988 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-55
+2025-11-27 14:58:11,993 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-56
+2025-11-27 14:58:11,997 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-50
+2025-11-27 14:58:12,003 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-51
+2025-11-27 14:58:12,007 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-52
+2025-11-27 14:58:12,011 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-57
+2025-11-27 14:58:12,015 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-60
+2025-11-27 14:58:12,020 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-54
+2025-11-27 14:58:12,023 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-59
+2025-11-27 14:58:12,027 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-58
+2025-11-27 14:58:12,031 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-61
+2025-11-27 14:58:12,034 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-317
+2025-11-27 14:58:12,037 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-6
+2025-11-27 14:58:12,042 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-63
+2025-11-27 14:58:12,045 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-62
+2025-11-27 14:58:12,048 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-301
+2025-11-27 14:58:12,052 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-292
+2025-11-27 14:58:12,056 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-65
+2025-11-27 14:58:12,059 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-64
+2025-11-27 14:58:12,063 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-67
+2025-11-27 14:58:12,066 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-68
+2025-11-27 14:58:12,069 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-69
+2025-11-27 14:58:12,074 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-70
+2025-11-27 14:58:12,078 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-71
+2025-11-27 14:58:12,081 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-72
+2025-11-27 14:58:12,084 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-66
+2025-11-27 14:58:12,087 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-74
+2025-11-27 14:58:12,091 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-73
+2025-11-27 14:58:12,095 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-281
+2025-11-27 14:58:12,099 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-75
+2025-11-27 14:58:12,102 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-307
+2025-11-27 14:58:12,106 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-331
+2025-11-27 14:58:12,109 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-76
+2025-11-27 14:58:12,112 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-77
+2025-11-27 14:58:12,122 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-78
+2025-11-27 14:58:12,125 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-79
+2025-11-27 14:58:12,128 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-80
+2025-11-27 14:58:12,131 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-81
+2025-11-27 14:58:12,133 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-82
+2025-11-27 14:58:12,136 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-83
+2025-11-27 14:58:12,139 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-84
+2025-11-27 14:58:12,142 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-85
+2025-11-27 14:58:12,145 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-86
+2025-11-27 14:58:12,148 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-87
+2025-11-27 14:58:12,152 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-88
+2025-11-27 14:58:12,155 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-89
+2025-11-27 14:58:12,159 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-90
+2025-11-27 14:58:12,162 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-91
+2025-11-27 14:58:12,166 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-92
+2025-11-27 14:58:12,177 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-93
+2025-11-27 14:58:12,181 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-94
+2025-11-27 14:58:12,184 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-95
+2025-11-27 14:58:12,187 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-96
+2025-11-27 14:58:12,189 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-97
+2025-11-27 14:58:12,193 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-98
+2025-11-27 14:58:12,196 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-99
+2025-11-27 14:58:12,198 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-100
+2025-11-27 14:58:12,202 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-101
+2025-11-27 14:58:12,205 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-102
+2025-11-27 14:58:12,208 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-103
+2025-11-27 14:58:12,212 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-104
+2025-11-27 14:58:12,216 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-105
+2025-11-27 14:58:12,220 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-106
+2025-11-27 14:58:12,223 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-107
+2025-11-27 14:58:12,226 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-108
+2025-11-27 14:58:12,229 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-109
+2025-11-27 14:58:12,233 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-110
+2025-11-27 14:58:12,235 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-111
+2025-11-27 14:58:12,237 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-112
+2025-11-27 14:58:12,239 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-113
+2025-11-27 14:58:12,243 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-114
+2025-11-27 14:58:12,246 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-115
+2025-11-27 14:58:12,248 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-116
+2025-11-27 14:58:12,252 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-117
+2025-11-27 14:58:12,255 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-118
+2025-11-27 14:58:12,258 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-119
+2025-11-27 14:58:12,262 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-120
+2025-11-27 14:58:12,265 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-121
+2025-11-27 14:58:12,269 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-122
+2025-11-27 14:58:12,273 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-123
+2025-11-27 14:58:12,276 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-124
+2025-11-27 14:58:12,280 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-125
+2025-11-27 14:58:12,287 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-126
+2025-11-27 14:58:12,291 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-127
+2025-11-27 14:58:12,295 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-128
+2025-11-27 14:58:12,298 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-129
+2025-11-27 14:58:12,302 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-130
+2025-11-27 14:58:12,306 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-242
+2025-11-27 14:58:12,310 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-241
+2025-11-27 14:58:12,313 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-7
+2025-11-27 14:58:12,317 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-243
+2025-11-27 14:58:12,321 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-244
+2025-11-27 14:58:12,324 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-250
+2025-11-27 14:58:12,327 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-245
+2025-11-27 14:58:12,331 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-248
+2025-11-27 14:58:12,335 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-246
+2025-11-27 14:58:12,339 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-249
+2025-11-27 14:58:12,342 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-247
+2025-11-27 14:58:12,345 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-240
+2025-11-27 14:58:12,348 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-291
+2025-11-27 14:58:12,351 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-1
+2025-11-27 14:58:12,354 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-4
+2025-11-27 14:58:12,357 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-2
+2025-11-27 14:58:12,361 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-132
+2025-11-27 14:58:12,365 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-131
+2025-11-27 14:58:12,370 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-3
+2025-11-27 14:58:12,374 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-254
+2025-11-27 14:58:12,379 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-252
+2025-11-27 14:58:12,383 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-257
+2025-11-27 14:58:12,387 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-256
+2025-11-27 14:58:12,389 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-251
+2025-11-27 14:58:12,393 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-258
+2025-11-27 14:58:12,407 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-253
+2025-11-27 14:58:12,410 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-255
+2025-11-27 14:58:12,413 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-226
+2025-11-27 14:58:12,416 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-228
+2025-11-27 14:58:12,421 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-227
+2025-11-27 14:58:12,424 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-237
+2025-11-27 14:58:12,428 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-236
+2025-11-27 14:58:12,431 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-235
+2025-11-27 14:58:12,435 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-234
+2025-11-27 14:58:12,438 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-232
+2025-11-27 14:58:12,443 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-233
+2025-11-27 14:58:12,447 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-230
+2025-11-27 14:58:12,451 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-231
+2025-11-27 14:58:12,455 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-225
+2025-11-27 14:58:12,458 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-229
+2025-11-27 14:58:12,462 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-212
+2025-11-27 14:58:12,466 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-211
+2025-11-27 14:58:12,469 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-269
+2025-11-27 14:58:12,473 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-210
+2025-11-27 14:58:12,478 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-217
+2025-11-27 14:58:12,481 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-214
+2025-11-27 14:58:12,485 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-215
+2025-11-27 14:58:12,488 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-216
+2025-11-27 14:58:12,491 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-213
+2025-11-27 14:58:12,494 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-209
+2025-11-27 14:58:12,497 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-268
+2025-11-27 14:58:12,501 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-270
+2025-11-27 14:58:12,504 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-221
+2025-11-27 14:58:12,507 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-224
+2025-11-27 14:58:12,511 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-139
+2025-11-27 14:58:12,514 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-138
+2025-11-27 14:58:12,519 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-177
+2025-11-27 14:58:12,523 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-176
+2025-11-27 14:58:12,527 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-181
+2025-11-27 14:58:12,532 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-180
+2025-11-27 14:58:12,537 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-167
+2025-11-27 14:58:12,541 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-166
+2025-11-27 14:58:12,545 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-173
+2025-11-27 14:58:12,548 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-172
+2025-11-27 14:58:12,553 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-171
+2025-11-27 14:58:12,563 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-170
+2025-11-27 14:58:12,567 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-165
+2025-11-27 14:58:12,573 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-164
+2025-11-27 14:58:12,577 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-169
+2025-11-27 14:58:12,581 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-168
+2025-11-27 14:58:12,584 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-155
+2025-11-27 14:58:12,587 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-154
+2025-11-27 14:58:12,592 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-159
+2025-11-27 14:58:12,595 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-158
+2025-11-27 14:58:12,598 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-147
+2025-11-27 14:58:12,603 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-146
+2025-11-27 14:58:12,606 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-157
+2025-11-27 14:58:12,610 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-156
+2025-11-27 14:58:12,613 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-153
+2025-11-27 14:58:12,617 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-152
+2025-11-27 14:58:12,621 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-183
+2025-11-27 14:58:12,625 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-182
+2025-11-27 14:58:12,630 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-161
+2025-11-27 14:58:12,633 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-160
+2025-11-27 14:58:12,637 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-151
+2025-11-27 14:58:12,642 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-150
+2025-11-27 14:58:12,646 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-143
+2025-11-27 14:58:12,650 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-142
+2025-11-27 14:58:12,655 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-141
+2025-11-27 14:58:12,658 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-140
+2025-11-27 14:58:12,663 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-179
+2025-11-27 14:58:12,667 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-178
+2025-11-27 14:58:12,671 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-175
+2025-11-27 14:58:12,676 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-174
+2025-11-27 14:58:12,681 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-149
+2025-11-27 14:58:12,684 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-148
+2025-11-27 14:58:12,688 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-145
+2025-11-27 14:58:12,692 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-144
+2025-11-27 14:58:12,696 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-163
+2025-11-27 14:58:12,699 INFO  unknown unknown org.dspace.discovery.SolrServiceImpl @ anonymous::indexed_object:MetadataField-162
+2025-11-27 14:58:13,487 INFO  unknown unknown org.dspace.scripts.handler.impl.CommandLineDSpaceRunnableHandler @ Done with indexing
+2025-11-27 14:58:13,555 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.MetadataSchema' removed from EhcacheManager.
+2025-11-27 14:58:13,555 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'default-query-results-region' removed from EhcacheManager.
+2025-11-27 14:58:13,555 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.MetadataField' removed from EhcacheManager.
+2025-11-27 14:58:13,555 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.alerts.SystemWideAlert' removed from EhcacheManager.
+2025-11-27 14:58:13,560 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.Community' removed from EhcacheManager.
+2025-11-27 14:58:13,560 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'default-update-timestamps-region' removed from EhcacheManager.
+2025-11-27 14:58:13,560 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.Collection' removed from EhcacheManager.
+2025-11-27 14:58:13,560 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.content.Site' removed from EhcacheManager.
+2025-11-27 14:58:13,560 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.eperson.EPerson' removed from EhcacheManager.
+2025-11-27 14:58:13,561 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'org.dspace.eperson.Group' removed from EhcacheManager.
+2025-11-27 14:58:13,582 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'sherpa.searchByJournalISSN' removed from EhcacheManager.
+2025-11-27 14:58:13,583 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'manifests' removed from EhcacheManager.
+2025-11-27 14:58:13,584 INFO  unknown unknown org.ehcache.core.EhcacheManager @ Cache 'canvasdimensions' removed from EhcacheManager.

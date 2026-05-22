@@ -1,0 +1,2 @@
+2025-10-07 01:15:00,367 INFO  unknown unknown org.dspace.app.sitemap.GenerateSitemaps @ anonymous::write_sitemap:type=html,num_files=1,communities=0,collections=0,items=177
+2025-10-07 01:15:00,369 INFO  unknown unknown org.dspace.app.sitemap.GenerateSitemaps @ anonymous::write_sitemap:type=html,num_files=1,communities=0,collections=0,items=177

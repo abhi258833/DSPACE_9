@@ -1,0 +1,248 @@
+2026-01-14 15:24:03.651 INFO import - 85 @ The script has started
+2026-01-14 15:24:03.658 INFO import - 85 @ Destination collections:
+2026-01-14 15:24:03.661 INFO import - 85 @ Owning Collection: Admin
+2026-01-14 15:24:05.014 ERROR import - 85 @ 'D:/techbets_manufacturing/dspace/imports' as defined by the key 'org.dspace.app.batchitemimport.work.dir' in dspace.cfg is not a valid directory
+2026-01-14 15:24:05.048 INFO import - 85 @ Extracting file: 1/contents
+2026-01-14 15:24:05.051 INFO import - 85 @ Extracting file: 1/dublin_core.xml
+2026-01-14 15:24:05.052 INFO import - 85 @ Extracting file: 1/pdf_admin.pdf
+2026-01-14 15:24:05.060 INFO import - 85 @ Extracting file: 1/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.060 INFO import - 85 @ Extracting file: 10/contents
+2026-01-14 15:24:05.062 INFO import - 85 @ Extracting file: 10/dublin_core.xml
+2026-01-14 15:24:05.064 INFO import - 85 @ Extracting file: 10/pdf_admin.pdf
+2026-01-14 15:24:05.072 INFO import - 85 @ Extracting file: 10/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.073 INFO import - 85 @ Extracting file: 11/contents
+2026-01-14 15:24:05.074 INFO import - 85 @ Extracting file: 11/dublin_core.xml
+2026-01-14 15:24:05.075 INFO import - 85 @ Extracting file: 11/pdf_admin.pdf
+2026-01-14 15:24:05.081 INFO import - 85 @ Extracting file: 11/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.082 INFO import - 85 @ Extracting file: 12/contents
+2026-01-14 15:24:05.084 INFO import - 85 @ Extracting file: 12/dublin_core.xml
+2026-01-14 15:24:05.086 INFO import - 85 @ Extracting file: 12/pdf_admin.pdf
+2026-01-14 15:24:05.091 INFO import - 85 @ Extracting file: 12/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.092 INFO import - 85 @ Extracting file: 13/contents
+2026-01-14 15:24:05.093 INFO import - 85 @ Extracting file: 13/dublin_core.xml
+2026-01-14 15:24:05.094 INFO import - 85 @ Extracting file: 13/pdf_admin.pdf
+2026-01-14 15:24:05.099 INFO import - 85 @ Extracting file: 13/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.100 INFO import - 85 @ Extracting file: 14/contents
+2026-01-14 15:24:05.102 INFO import - 85 @ Extracting file: 14/dublin_core.xml
+2026-01-14 15:24:05.104 INFO import - 85 @ Extracting file: 14/pdf_admin.pdf
+2026-01-14 15:24:05.108 INFO import - 85 @ Extracting file: 14/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.109 INFO import - 85 @ Extracting file: 15/contents
+2026-01-14 15:24:05.110 INFO import - 85 @ Extracting file: 15/dublin_core.xml
+2026-01-14 15:24:05.111 INFO import - 85 @ Extracting file: 15/pdf_admin.pdf
+2026-01-14 15:24:05.118 INFO import - 85 @ Extracting file: 15/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.120 INFO import - 85 @ Extracting file: 2/contents
+2026-01-14 15:24:05.121 INFO import - 85 @ Extracting file: 2/dublin_core.xml
+2026-01-14 15:24:05.123 INFO import - 85 @ Extracting file: 2/pdf_admin.pdf
+2026-01-14 15:24:05.127 INFO import - 85 @ Extracting file: 2/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.128 INFO import - 85 @ Extracting file: 3/contents
+2026-01-14 15:24:05.128 INFO import - 85 @ Extracting file: 3/dublin_core.xml
+2026-01-14 15:24:05.130 INFO import - 85 @ Extracting file: 3/pdf_admin.pdf
+2026-01-14 15:24:05.134 INFO import - 85 @ Extracting file: 3/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.135 INFO import - 85 @ Extracting file: 4/contents
+2026-01-14 15:24:05.137 INFO import - 85 @ Extracting file: 4/dublin_core.xml
+2026-01-14 15:24:05.138 INFO import - 85 @ Extracting file: 4/pdf_admin.pdf
+2026-01-14 15:24:05.141 INFO import - 85 @ Extracting file: 4/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.142 INFO import - 85 @ Extracting file: 5/contents
+2026-01-14 15:24:05.142 INFO import - 85 @ Extracting file: 5/dublin_core.xml
+2026-01-14 15:24:05.144 INFO import - 85 @ Extracting file: 5/pdf_admin.pdf
+2026-01-14 15:24:05.147 INFO import - 85 @ Extracting file: 5/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.147 INFO import - 85 @ Extracting file: 6/contents
+2026-01-14 15:24:05.148 INFO import - 85 @ Extracting file: 6/dublin_core.xml
+2026-01-14 15:24:05.148 INFO import - 85 @ Extracting file: 6/pdf_admin.pdf
+2026-01-14 15:24:05.154 INFO import - 85 @ Extracting file: 6/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.155 INFO import - 85 @ Extracting file: 7/contents
+2026-01-14 15:24:05.155 INFO import - 85 @ Extracting file: 7/dublin_core.xml
+2026-01-14 15:24:05.157 INFO import - 85 @ Extracting file: 7/pdf_admin.pdf
+2026-01-14 15:24:05.161 INFO import - 85 @ Extracting file: 7/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.162 INFO import - 85 @ Extracting file: 8/contents
+2026-01-14 15:24:05.162 INFO import - 85 @ Extracting file: 8/dublin_core.xml
+2026-01-14 15:24:05.162 INFO import - 85 @ Extracting file: 8/pdf_admin.pdf
+2026-01-14 15:24:05.167 INFO import - 85 @ Extracting file: 8/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.169 INFO import - 85 @ Extracting file: 9/contents
+2026-01-14 15:24:05.170 INFO import - 85 @ Extracting file: 9/dublin_core.xml
+2026-01-14 15:24:05.171 INFO import - 85 @ Extracting file: 9/pdf_admin.pdf
+2026-01-14 15:24:05.176 INFO import - 85 @ Extracting file: 9/Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.235 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\1\dublin_core.xml
+2026-01-14 15:24:05.237 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: Transformer-001
+2026-01-14 15:24:05.265 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0101
+2026-01-14 15:24:05.272 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Utility Bill
+2026-01-14 15:24:05.275 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Electricity Consumption Report
+2026-01-14 15:24:05.280 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-04-10
+2026-01-14 15:24:05.285 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\1\contents
+2026-01-14 15:24:05.422 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:05.482 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:05.484 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:05.484 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:05.987 INFO import - 85 @ 0 1
+2026-01-14 15:24:06.004 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\10\dublin_core.xml
+2026-01-14 15:24:06.005 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: GuardUniform-102
+2026-01-14 15:24:06.009 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0110
+2026-01-14 15:24:06.011 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Electrical Fault Report
+2026-01-14 15:24:06.014 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Power Supply Complaint Register
+2026-01-14 15:24:06.016 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-25
+2026-01-14 15:24:06.019 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\10\contents
+2026-01-14 15:24:06.334 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:06.394 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:06.395 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:06.396 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:06.769 INFO import - 85 @ 1 10
+2026-01-14 15:24:06.839 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\11\dublin_core.xml
+2026-01-14 15:24:06.840 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: WalkieTalkie-103
+2026-01-14 15:24:06.842 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0111
+2026-01-14 15:24:06.845 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Surveillance Footage Record
+2026-01-14 15:24:06.849 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Security Guard Attendance Sheet
+2026-01-14 15:24:06.852 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-04-01
+2026-01-14 15:24:06.863 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\11\contents
+2026-01-14 15:24:07.003 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:07.126 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:07.127 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:07.127 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:07.247 INFO import - 85 @ 2 11
+2026-01-14 15:24:07.260 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\12\dublin_core.xml
+2026-01-14 15:24:07.260 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: TorchLight-104
+2026-01-14 15:24:07.262 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0112
+2026-01-14 15:24:07.263 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Energy Audit Summary
+2026-01-14 15:24:07.264 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Visitor Entry Log
+2026-01-14 15:24:07.267 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-04-01
+2026-01-14 15:24:07.268 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\12\contents
+2026-01-14 15:24:07.330 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:07.396 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:07.397 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:07.398 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:07.746 INFO import - 85 @ 3 12
+2026-01-14 15:24:07.771 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\13\dublin_core.xml
+2026-01-14 15:24:07.773 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: MetalDetector-105
+2026-01-14 15:24:07.777 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0113
+2026-01-14 15:24:07.779 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Facility Cleaning Report
+2026-01-14 15:24:07.782 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Surveillance Equipment Inventory
+2026-01-14 15:24:07.787 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-04-01
+2026-01-14 15:24:07.790 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\13\contents
+2026-01-14 15:24:07.981 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:08.087 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:08.087 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:08.089 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:08.391 INFO import - 85 @ 4 13
+2026-01-14 15:24:08.428 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\14\dublin_core.xml
+2026-01-14 15:24:08.430 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: VisitorPass-106
+2026-01-14 15:24:08.432 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0114
+2026-01-14 15:24:08.436 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Work Permit Register
+2026-01-14 15:24:08.438 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Incident Report Log
+2026-01-14 15:24:08.442 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-04-01
+2026-01-14 15:24:08.445 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\14\contents
+2026-01-14 15:24:08.570 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:08.659 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:08.659 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:08.660 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:09.017 INFO import - 85 @ 5 14
+2026-01-14 15:24:09.044 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\15\dublin_core.xml
+2026-01-14 15:24:09.044 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: SecurityAlarm-107
+2026-01-14 15:24:09.046 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0115
+2026-01-14 15:24:09.049 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Emergency Drill Report
+2026-01-14 15:24:09.051 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Access Control Register
+2026-01-14 15:24:09.053 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-04-01
+2026-01-14 15:24:09.055 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\15\contents
+2026-01-14 15:24:09.144 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:09.231 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:09.233 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:09.233 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:09.441 INFO import - 85 @ 6 15
+2026-01-14 15:24:09.537 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\2\dublin_core.xml
+2026-01-14 15:24:09.538 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: PowerMeter-002
+2026-01-14 15:24:09.541 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0102
+2026-01-14 15:24:09.542 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Maintenance Report
+2026-01-14 15:24:09.544 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Power Distribution Summary
+2026-01-14 15:24:09.545 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-04-01
+2026-01-14 15:24:09.547 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\2\contents
+2026-01-14 15:24:09.645 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:09.710 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:09.711 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:09.711 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:09.945 INFO import - 85 @ 7 2
+2026-01-14 15:24:09.960 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\3\dublin_core.xml
+2026-01-14 15:24:09.961 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: CircuitBreaker-003
+2026-01-14 15:24:09.965 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0103
+2026-01-14 15:24:09.970 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Visitor Log
+2026-01-14 15:24:09.972 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Transformer Maintenance Record
+2026-01-14 15:24:09.974 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-25
+2026-01-14 15:24:09.976 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\3\contents
+2026-01-14 15:24:10.076 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:10.154 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:10.156 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:10.158 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:10.415 INFO import - 85 @ 8 3
+2026-01-14 15:24:10.444 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\4\dublin_core.xml
+2026-01-14 15:24:10.445 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: ElectricPole-004
+2026-01-14 15:24:10.447 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0104
+2026-01-14 15:24:10.451 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Power Consumption Sheet
+2026-01-14 15:24:10.457 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Meter Reading Log
+2026-01-14 15:24:10.459 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-25
+2026-01-14 15:24:10.461 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\4\contents
+2026-01-14 15:24:10.552 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:10.596 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:10.596 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:10.597 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:10.742 INFO import - 85 @ 9 4
+2026-01-14 15:24:10.758 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\5\dublin_core.xml
+2026-01-14 15:24:10.758 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: CableRoll-005
+2026-01-14 15:24:10.759 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0105
+2026-01-14 15:24:10.762 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Equipment Inspection Report
+2026-01-14 15:24:10.764 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Energy Audit Report
+2026-01-14 15:24:10.765 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-25
+2026-01-14 15:24:10.768 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\5\contents
+2026-01-14 15:24:10.824 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:10.859 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:10.860 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:10.860 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:11.131 INFO import - 85 @ 10 5
+2026-01-14 15:24:11.160 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\6\dublin_core.xml
+2026-01-14 15:24:11.160 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: Generator-006
+2026-01-14 15:24:11.164 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0106
+2026-01-14 15:24:11.171 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Generator Maintenance Log
+2026-01-14 15:24:11.174 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Load Analysis Document
+2026-01-14 15:24:11.176 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-25
+2026-01-14 15:24:11.177 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\6\contents
+2026-01-14 15:24:11.281 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:11.339 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:11.339 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:11.340 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:11.585 INFO import - 85 @ 11 6
+2026-01-14 15:24:11.595 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\7\dublin_core.xml
+2026-01-14 15:24:11.596 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: SwitchBox-007
+2026-01-14 15:24:11.597 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0107
+2026-01-14 15:24:11.598 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Security Patrol Sheet
+2026-01-14 15:24:11.598 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Outage Management Report
+2026-01-14 15:24:11.600 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-25
+2026-01-14 15:24:11.601 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\7\contents
+2026-01-14 15:24:11.676 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:11.732 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:11.732 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:11.734 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:11.925 INFO import - 85 @ 12 7
+2026-01-14 15:24:11.937 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\8\dublin_core.xml
+2026-01-14 15:24:11.937 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: VoltageStabilizer-008
+2026-01-14 15:24:11.939 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0108
+2026-01-14 15:24:11.940 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Access Control Record
+2026-01-14 15:24:11.942 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Safety Inspection Checklist
+2026-01-14 15:24:11.944 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-25
+2026-01-14 15:24:11.945 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\8\contents
+2026-01-14 15:24:12.136 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:12.259 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:12.260 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:12.268 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:12.574 INFO import - 85 @ 13 8
+2026-01-14 15:24:12.615 INFO import - 85 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\9\dublin_core.xml
+2026-01-14 15:24:12.617 INFO import - 85 @ 	Schema: dc Element: assetid Qualifier: none Value: SecurityCamera-101
+2026-01-14 15:24:12.624 INFO import - 85 @ 	Schema: dc Element: invoiceNumber Qualifier: none Value: INV-2025-0109
+2026-01-14 15:24:12.628 INFO import - 85 @ 	Schema: dc Element: DocType Qualifier: none Value: Fire Safety Checklist
+2026-01-14 15:24:12.631 INFO import - 85 @ 	Schema: dc Element: VendorName Qualifier: none Value: Billing and Tariff Summary
+2026-01-14 15:24:12.634 INFO import - 85 @ 	Schema: dc Element: date Qualifier: issued Value: 2025-01-25
+2026-01-14 15:24:12.637 INFO import - 85 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\admin_documetnt_dms.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\9\contents
+2026-01-14 15:24:13.170 INFO import - 85 @ 	Bitstream: pdf_admin.pdf
+2026-01-14 15:24:13.306 INFO import - 85 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:24:13.307 INFO import - 85 @ Processing handle file: handle
+2026-01-14 15:24:13.308 WARNING import - 85 @ It appears there is no handle file -- generating one
+2026-01-14 15:24:13.652 INFO import - 85 @ 14 9
+2026-01-14 15:24:17.312 INFO import - 85 @ Started: 1768384443651
+2026-01-14 15:24:17.314 INFO import - 85 @ Ended: 1768384457312
+2026-01-14 15:24:17.316 INFO import - 85 @ Elapsed time: 13 secs (13661 msecs)
+2026-01-14 15:24:17.318 INFO import - 85 @ The script has completed

@@ -1,0 +1,3 @@
+2025-08-16 12:37:33,615 INFO  unknown unknown org.dspace.app.sitemap.GenerateSitemaps @ anonymous::write_sitemap:type=html,num_files=1,communities=1,collections=1,items=227
+2025-08-16 12:37:33,624 INFO  unknown unknown org.dspace.app.sitemap.GenerateSitemaps @ anonymous::write_sitemap:type=html,num_files=1,communities=1,collections=1,items=227
+2025-08-16 12:37:33,626 INFO  unknown unknown org.dspace.app.solrdatabaseresync.SolrDatabaseResyncCli @ Starting Item resync of Solr and Database...

@@ -1,0 +1,139 @@
+
+P.O. NUMBER DATE
+
+VENDOR CUSTOMER
+
+NAME NAME
+
+COMPANY NAME COMPANY NAME
+
+ADDRESS ADDRESS
+
+PHONE PHONE
+
+EMAIL ADDRESS EMAIL ADDRESS
+
+SHIPPING TERMS SHIPPING METHOD DELIVERY DATE
+
+Code Quantity Unit Price Amount
+
+Discount (%)
+
+Sales Tax (%)
+
+PURCHASE ORDER
+
+Product Description
+
+Subtotal ($)
+
+Other Cost ($)
+
+Shipping & Handling ($)
+
+Total Amount ($)
+
+Note:
+
+
+	F01001: <Company Name>
+	Reset Form: 
+	Save Form: 
+	Print Form: 
+	F01002: <Address><Address><Contact Number><Default Email Address><Website URL>
+	F01004: nn/dd/yyyy
+	F01003: 23781
+	F01005: <Sales Person>
+	F01006: <Company Name>
+	F01007: <Address>
+	F01008: <Phone>
+	F01010: John Smith
+	F01011: Redline Auto Center
+	F01012: 16040 S. US 27Lansing, Michigan 48906
+	F01013: 517-367-7010
+	F02001a: 304-98632
+	F02001b: Brake Discs, Pads & Calipers
+	F02001c: 4
+	F02001d: 111.36
+	F02001e: 445.44
+	F02002a: 501-35587
+	F02002b: Control Arm
+	F02002c: 2
+	F02002d: 60.93
+	F02002e: 121.86
+	F02003a: 886-19386
+	F02003b: Suspension Lift Kit
+	F02003c: 2
+	F02003d: 399.83
+	F02003e: 799.66
+	F02004a: 
+	F02004b: 
+	F02004c: 
+	F02004d: 
+	F02004e: 0
+	F02005a: 
+	F02005b: 
+	F02005c: 
+	F02005d: 
+	F02005e: 0
+	F02006a: 
+	F02006b: 
+	F02006c: 
+	F02006d: 
+	F02006e: 0
+	F02007a: 
+	F02007b: 
+	F02007c: 
+	F02007d: 
+	F02007e: 0
+	F02008a: 
+	F02008b: 
+	F02008c: 
+	F02008d: 
+	F02008e: 0
+	F02009a: 
+	F02009b: 
+	F02009c: 
+	F02009d: 
+	F02009e: 0
+	F02010a: 
+	F02010b: 
+	F02010c: 
+	F02010d: 
+	F02010e: 0
+	F02011a: 
+	F02011b: 
+	F02011c: 
+	F02011d: 
+	F02011e: 0
+	F02012a: 
+	F02012b: 
+	F02012c: 
+	F02012d: 
+	F02012e: 0
+	F02013a: 
+	F02013b: 
+	F02013c: 
+	F02013d: 
+	F02013e: 0
+	F02014a: 
+	F02014c: 
+	F02014d: 
+	F02014e: 0
+	F02015e: 1366.96
+	F02016e: 136.696
+	F02017e: 164.0352
+	F02018e: 500
+	F02017d: 12
+	F02016d: 10
+	F02019e: 800
+	F02020e: 2694.2992000000004
+	F01009: <Email Address>
+	F01014: johnsmith@redline.com
+	F01015: Freight on Board
+	F01016: Air & Land
+	F01017: mm/dd/yyyy
+	F03001: Payment shall be 30 days upon receipt of the items above.
+	F02014b: 
+
+

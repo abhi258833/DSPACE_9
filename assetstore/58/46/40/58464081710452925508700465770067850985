@@ -1,0 +1,328 @@
+2026-01-15 12:36:58.810 INFO import - 90 @ The script has started
+2026-01-15 12:36:58.815 INFO import - 90 @ Destination collections:
+2026-01-15 12:36:58.817 INFO import - 90 @ Owning Collection: HR
+2026-01-15 12:37:05.171 ERROR import - 90 @ 'D:/techbets_manufacturing/dspace/imports' as defined by the key 'org.dspace.app.batchitemimport.work.dir' in dspace.cfg is not a valid directory
+2026-01-15 12:37:05.191 INFO import - 90 @ Extracting file: 1/828107.pdf
+2026-01-15 12:37:05.208 INFO import - 90 @ Extracting file: 1/contents
+2026-01-15 12:37:05.208 INFO import - 90 @ Extracting file: 1/dublin_core.xml
+2026-01-15 12:37:05.212 INFO import - 90 @ Extracting file: 1/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.213 INFO import - 90 @ Extracting file: 10/828108.pdf
+2026-01-15 12:37:05.236 INFO import - 90 @ Extracting file: 10/contents
+2026-01-15 12:37:05.237 INFO import - 90 @ Extracting file: 10/dublin_core.xml
+2026-01-15 12:37:05.238 INFO import - 90 @ Extracting file: 10/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.239 INFO import - 90 @ Extracting file: 11/828114.pdf
+2026-01-15 12:37:05.252 INFO import - 90 @ Extracting file: 11/contents
+2026-01-15 12:37:05.252 INFO import - 90 @ Extracting file: 11/dublin_core.xml
+2026-01-15 12:37:05.253 INFO import - 90 @ Extracting file: 11/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.254 INFO import - 90 @ Extracting file: 12/828103.pdf
+2026-01-15 12:37:05.293 INFO import - 90 @ Extracting file: 12/contents
+2026-01-15 12:37:05.295 INFO import - 90 @ Extracting file: 12/dublin_core.xml
+2026-01-15 12:37:05.295 INFO import - 90 @ Extracting file: 12/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.296 INFO import - 90 @ Extracting file: 13/828104.pdf
+2026-01-15 12:37:05.323 INFO import - 90 @ Extracting file: 13/contents
+2026-01-15 12:37:05.324 INFO import - 90 @ Extracting file: 13/dublin_core.xml
+2026-01-15 12:37:05.325 INFO import - 90 @ Extracting file: 13/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.329 INFO import - 90 @ Extracting file: 14/828105.pdf
+2026-01-15 12:37:05.375 INFO import - 90 @ Extracting file: 14/contents
+2026-01-15 12:37:05.375 INFO import - 90 @ Extracting file: 14/dublin_core.xml
+2026-01-15 12:37:05.376 INFO import - 90 @ Extracting file: 14/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.378 INFO import - 90 @ Extracting file: 15/828106.pdf
+2026-01-15 12:37:05.415 INFO import - 90 @ Extracting file: 15/contents
+2026-01-15 12:37:05.416 INFO import - 90 @ Extracting file: 15/dublin_core.xml
+2026-01-15 12:37:05.417 INFO import - 90 @ Extracting file: 15/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.417 INFO import - 90 @ Extracting file: 16/828115.pdf
+2026-01-15 12:37:05.426 INFO import - 90 @ Extracting file: 16/contents
+2026-01-15 12:37:05.427 INFO import - 90 @ Extracting file: 16/dublin_core.xml
+2026-01-15 12:37:05.429 INFO import - 90 @ Extracting file: 16/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.429 INFO import - 90 @ Extracting file: 17/828107.pdf
+2026-01-15 12:37:05.447 INFO import - 90 @ Extracting file: 17/contents
+2026-01-15 12:37:05.447 INFO import - 90 @ Extracting file: 17/dublin_core.xml
+2026-01-15 12:37:05.448 INFO import - 90 @ Extracting file: 17/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.449 INFO import - 90 @ Extracting file: 18/828108.pdf
+2026-01-15 12:37:05.463 INFO import - 90 @ Extracting file: 18/contents
+2026-01-15 12:37:05.464 INFO import - 90 @ Extracting file: 18/dublin_core.xml
+2026-01-15 12:37:05.464 INFO import - 90 @ Extracting file: 18/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.465 INFO import - 90 @ Extracting file: 19/828114.pdf
+2026-01-15 12:37:05.474 INFO import - 90 @ Extracting file: 19/contents
+2026-01-15 12:37:05.475 INFO import - 90 @ Extracting file: 19/dublin_core.xml
+2026-01-15 12:37:05.477 INFO import - 90 @ Extracting file: 19/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.478 INFO import - 90 @ Extracting file: 2/828108.pdf
+2026-01-15 12:37:05.495 INFO import - 90 @ Extracting file: 2/contents
+2026-01-15 12:37:05.497 INFO import - 90 @ Extracting file: 2/dublin_core.xml
+2026-01-15 12:37:05.498 INFO import - 90 @ Extracting file: 2/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.499 INFO import - 90 @ Extracting file: 20/828103.pdf
+2026-01-15 12:37:05.538 INFO import - 90 @ Extracting file: 20/contents
+2026-01-15 12:37:05.541 INFO import - 90 @ Extracting file: 20/dublin_core.xml
+2026-01-15 12:37:05.543 INFO import - 90 @ Extracting file: 20/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.543 INFO import - 90 @ Extracting file: 3/828114.pdf
+2026-01-15 12:37:05.558 INFO import - 90 @ Extracting file: 3/contents
+2026-01-15 12:37:05.559 INFO import - 90 @ Extracting file: 3/dublin_core.xml
+2026-01-15 12:37:05.562 INFO import - 90 @ Extracting file: 3/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.563 INFO import - 90 @ Extracting file: 4/828103.pdf
+2026-01-15 12:37:05.606 INFO import - 90 @ Extracting file: 4/contents
+2026-01-15 12:37:05.607 INFO import - 90 @ Extracting file: 4/dublin_core.xml
+2026-01-15 12:37:05.608 INFO import - 90 @ Extracting file: 4/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.612 INFO import - 90 @ Extracting file: 5/828104.pdf
+2026-01-15 12:37:05.652 INFO import - 90 @ Extracting file: 5/contents
+2026-01-15 12:37:05.654 INFO import - 90 @ Extracting file: 5/dublin_core.xml
+2026-01-15 12:37:05.655 INFO import - 90 @ Extracting file: 5/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.656 INFO import - 90 @ Extracting file: 6/828105.pdf
+2026-01-15 12:37:05.700 INFO import - 90 @ Extracting file: 6/contents
+2026-01-15 12:37:05.701 INFO import - 90 @ Extracting file: 6/dublin_core.xml
+2026-01-15 12:37:05.701 INFO import - 90 @ Extracting file: 6/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.702 INFO import - 90 @ Extracting file: 7/828106.pdf
+2026-01-15 12:37:05.738 INFO import - 90 @ Extracting file: 7/contents
+2026-01-15 12:37:05.740 INFO import - 90 @ Extracting file: 7/dublin_core.xml
+2026-01-15 12:37:05.740 INFO import - 90 @ Extracting file: 7/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.744 INFO import - 90 @ Extracting file: 8/828115.pdf
+2026-01-15 12:37:05.752 INFO import - 90 @ Extracting file: 8/contents
+2026-01-15 12:37:05.753 INFO import - 90 @ Extracting file: 8/dublin_core.xml
+2026-01-15 12:37:05.754 INFO import - 90 @ Extracting file: 8/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.755 INFO import - 90 @ Extracting file: 9/828107.pdf
+2026-01-15 12:37:05.778 INFO import - 90 @ Extracting file: 9/contents
+2026-01-15 12:37:05.779 INFO import - 90 @ Extracting file: 9/dublin_core.xml
+2026-01-15 12:37:05.780 INFO import - 90 @ Extracting file: 9/Thumbnail_TIT_01.jpg
+2026-01-15 12:37:05.843 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\1\dublin_core.xml
+2026-01-15 12:37:05.843 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1021
+2026-01-15 12:37:05.846 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-021
+2026-01-15 12:37:05.847 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Performance Appraisal
+2026-01-15 12:37:05.849 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Arjun Malhotra
+2026-01-15 12:37:05.849 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-01-12
+2026-01-15 12:37:05.853 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\1\contents
+2026-01-15 12:37:06.057 INFO import - 90 @ 	Bitstream: 828107.pdf
+2026-01-15 12:37:06.212 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:06.214 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:06.215 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:06.382 INFO import - 90 @ 0 1
+2026-01-15 12:37:06.393 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\10\dublin_core.xml
+2026-01-15 12:37:06.393 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1030
+2026-01-15 12:37:06.396 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-030
+2026-01-15 12:37:06.397 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Offer Letter
+2026-01-15 12:37:06.399 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Sahil Choudhary
+2026-01-15 12:37:06.401 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-05-22
+2026-01-15 12:37:06.403 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\10\contents
+2026-01-15 12:37:06.508 INFO import - 90 @ 	Bitstream: 828108.pdf
+2026-01-15 12:37:06.547 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:06.549 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:06.549 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:06.717 INFO import - 90 @ 1 10
+2026-01-15 12:37:06.727 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\11\dublin_core.xml
+2026-01-15 12:37:06.727 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1031
+2026-01-15 12:37:06.728 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-031
+2026-01-15 12:37:06.730 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Transfer Order
+2026-01-15 12:37:06.732 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Deepak Mishra
+2026-01-15 12:37:06.733 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-05-30
+2026-01-15 12:37:06.735 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\11\contents
+2026-01-15 12:37:06.827 INFO import - 90 @ 	Bitstream: 828114.pdf
+2026-01-15 12:37:06.872 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:06.873 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:06.874 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:07.010 INFO import - 90 @ 2 11
+2026-01-15 12:37:07.039 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\12\dublin_core.xml
+2026-01-15 12:37:07.039 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1032
+2026-01-15 12:37:07.042 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-032
+2026-01-15 12:37:07.050 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Offer Letter
+2026-01-15 12:37:07.057 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Pooja Nair
+2026-01-15 12:37:07.060 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-09-14
+2026-01-15 12:37:07.066 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\12\contents
+2026-01-15 12:37:07.182 INFO import - 90 @ 	Bitstream: 828103.pdf
+2026-01-15 12:37:07.288 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:07.290 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:07.291 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:07.497 INFO import - 90 @ 3 12
+2026-01-15 12:37:07.510 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\13\dublin_core.xml
+2026-01-15 12:37:07.511 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1033
+2026-01-15 12:37:07.513 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-033
+2026-01-15 12:37:07.515 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Appointment Letter
+2026-01-15 12:37:07.516 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Deepak Mishra
+2026-01-15 12:37:07.518 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-08-28
+2026-01-15 12:37:07.520 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\13\contents
+2026-01-15 12:37:07.626 INFO import - 90 @ 	Bitstream: 828104.pdf
+2026-01-15 12:37:07.664 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:07.665 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:07.665 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:07.762 INFO import - 90 @ 4 13
+2026-01-15 12:37:07.770 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\14\dublin_core.xml
+2026-01-15 12:37:07.771 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1034
+2026-01-15 12:37:07.772 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-034
+2026-01-15 12:37:07.774 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Promotion Letter
+2026-01-15 12:37:07.776 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Nitin Aggarwal
+2026-01-15 12:37:07.781 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-06-07
+2026-01-15 12:37:07.784 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\14\contents
+2026-01-15 12:37:07.900 INFO import - 90 @ 	Bitstream: 828105.pdf
+2026-01-15 12:37:07.936 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:07.937 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:07.937 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:08.069 INFO import - 90 @ 5 14
+2026-01-15 12:37:08.080 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\15\dublin_core.xml
+2026-01-15 12:37:08.082 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1035
+2026-01-15 12:37:08.083 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-035
+2026-01-15 12:37:08.083 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Resume
+2026-01-15 12:37:08.085 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Shreya Joshi
+2026-01-15 12:37:08.086 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-02-19
+2026-01-15 12:37:08.087 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\15\contents
+2026-01-15 12:37:08.202 INFO import - 90 @ 	Bitstream: 828106.pdf
+2026-01-15 12:37:08.239 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:08.239 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:08.239 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:08.371 INFO import - 90 @ 6 15
+2026-01-15 12:37:08.382 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\16\dublin_core.xml
+2026-01-15 12:37:08.383 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1036
+2026-01-15 12:37:08.385 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-036
+2026-01-15 12:37:08.386 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Offer Letter
+2026-01-15 12:37:08.387 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Ankit Bansal
+2026-01-15 12:37:08.389 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-02-02
+2026-01-15 12:37:08.391 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\16\contents
+2026-01-15 12:37:08.472 INFO import - 90 @ 	Bitstream: 828115.pdf
+2026-01-15 12:37:08.504 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:08.505 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:08.505 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:08.597 INFO import - 90 @ 7 16
+2026-01-15 12:37:08.605 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\17\dublin_core.xml
+2026-01-15 12:37:08.605 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1037
+2026-01-15 12:37:08.606 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-037
+2026-01-15 12:37:08.608 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Appointment Letter
+2026-01-15 12:37:08.610 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Pooja Nair
+2026-01-15 12:37:08.612 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-06-11
+2026-01-15 12:37:08.614 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\17\contents
+2026-01-15 12:37:08.689 INFO import - 90 @ 	Bitstream: 828107.pdf
+2026-01-15 12:37:08.730 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:08.731 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:08.732 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:08.860 INFO import - 90 @ 8 17
+2026-01-15 12:37:08.868 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\18\dublin_core.xml
+2026-01-15 12:37:08.869 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1038
+2026-01-15 12:37:08.870 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-038
+2026-01-15 12:37:08.872 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Payslip
+2026-01-15 12:37:08.874 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Pooja Nair
+2026-01-15 12:37:08.876 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-03-24
+2026-01-15 12:37:08.877 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\18\contents
+2026-01-15 12:37:08.960 INFO import - 90 @ 	Bitstream: 828108.pdf
+2026-01-15 12:37:09.017 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:09.017 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:09.018 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:09.168 INFO import - 90 @ 9 18
+2026-01-15 12:37:09.179 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\19\dublin_core.xml
+2026-01-15 12:37:09.180 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1039
+2026-01-15 12:37:09.181 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-039
+2026-01-15 12:37:09.182 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Resume
+2026-01-15 12:37:09.185 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Shreya Joshi
+2026-01-15 12:37:09.185 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-03-06
+2026-01-15 12:37:09.187 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\19\contents
+2026-01-15 12:37:09.264 INFO import - 90 @ 	Bitstream: 828114.pdf
+2026-01-15 12:37:09.317 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:09.317 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:09.318 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:09.456 INFO import - 90 @ 10 19
+2026-01-15 12:37:09.467 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\2\dublin_core.xml
+2026-01-15 12:37:09.467 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1022
+2026-01-15 12:37:09.469 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-022
+2026-01-15 12:37:09.471 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Training Certificate
+2026-01-15 12:37:09.473 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Rakesh Iyer
+2026-01-15 12:37:09.474 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-02-18
+2026-01-15 12:37:09.475 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\2\contents
+2026-01-15 12:37:09.585 INFO import - 90 @ 	Bitstream: 828108.pdf
+2026-01-15 12:37:09.627 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:09.627 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:09.627 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:09.759 INFO import - 90 @ 11 2
+2026-01-15 12:37:09.766 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\20\dublin_core.xml
+2026-01-15 12:37:09.767 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1040
+2026-01-15 12:37:09.767 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-040
+2026-01-15 12:37:09.768 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Offer Letter
+2026-01-15 12:37:09.769 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Shreya Joshi
+2026-01-15 12:37:09.770 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-04-17
+2026-01-15 12:37:09.773 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\20\contents
+2026-01-15 12:37:09.848 INFO import - 90 @ 	Bitstream: 828103.pdf
+2026-01-15 12:37:09.897 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:09.897 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:09.897 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:10.007 INFO import - 90 @ 12 20
+2026-01-15 12:37:10.016 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\3\dublin_core.xml
+2026-01-15 12:37:10.016 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1023
+2026-01-15 12:37:10.017 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-023
+2026-01-15 12:37:10.018 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Warning Letter
+2026-01-15 12:37:10.019 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Sahil Choudhary
+2026-01-15 12:37:10.022 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-07-05
+2026-01-15 12:37:10.023 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\3\contents
+2026-01-15 12:37:10.084 INFO import - 90 @ 	Bitstream: 828114.pdf
+2026-01-15 12:37:10.117 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:10.117 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:10.118 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:10.246 INFO import - 90 @ 13 3
+2026-01-15 12:37:10.253 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\4\dublin_core.xml
+2026-01-15 12:37:10.255 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1024
+2026-01-15 12:37:10.257 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-024
+2026-01-15 12:37:10.258 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Payslip
+2026-01-15 12:37:10.259 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Sahil Choudhary
+2026-01-15 12:37:10.261 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-03-09
+2026-01-15 12:37:10.263 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\4\contents
+2026-01-15 12:37:10.346 INFO import - 90 @ 	Bitstream: 828103.pdf
+2026-01-15 12:37:10.378 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:10.378 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:10.380 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:10.527 INFO import - 90 @ 14 4
+2026-01-15 12:37:10.534 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\5\dublin_core.xml
+2026-01-15 12:37:10.535 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1025
+2026-01-15 12:37:10.536 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-025
+2026-01-15 12:37:10.538 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Performance Appraisal
+2026-01-15 12:37:10.539 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Manoj Kulkarni
+2026-01-15 12:37:10.540 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-04-27
+2026-01-15 12:37:10.542 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\5\contents
+2026-01-15 12:37:10.630 INFO import - 90 @ 	Bitstream: 828104.pdf
+2026-01-15 12:37:10.672 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:10.672 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:10.674 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:10.815 INFO import - 90 @ 15 5
+2026-01-15 12:37:10.880 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\6\dublin_core.xml
+2026-01-15 12:37:10.880 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1026
+2026-01-15 12:37:10.881 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-026
+2026-01-15 12:37:10.882 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Appointment Letter
+2026-01-15 12:37:10.883 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Ankit Bansal
+2026-01-15 12:37:10.883 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-05-15
+2026-01-15 12:37:10.885 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\6\contents
+2026-01-15 12:37:10.979 INFO import - 90 @ 	Bitstream: 828105.pdf
+2026-01-15 12:37:11.010 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:11.010 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:11.011 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:11.101 INFO import - 90 @ 16 6
+2026-01-15 12:37:11.107 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\7\dublin_core.xml
+2026-01-15 12:37:11.107 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1027
+2026-01-15 12:37:11.108 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-027
+2026-01-15 12:37:11.109 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Promotion Letter
+2026-01-15 12:37:11.109 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Pooja Nair
+2026-01-15 12:37:11.110 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-08-21
+2026-01-15 12:37:11.111 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\7\contents
+2026-01-15 12:37:11.182 INFO import - 90 @ 	Bitstream: 828106.pdf
+2026-01-15 12:37:11.250 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:11.250 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:11.250 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:11.425 INFO import - 90 @ 17 7
+2026-01-15 12:37:11.432 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\8\dublin_core.xml
+2026-01-15 12:37:11.432 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1028
+2026-01-15 12:37:11.433 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-028
+2026-01-15 12:37:11.436 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Payslip
+2026-01-15 12:37:11.439 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Manoj Kulkarni
+2026-01-15 12:37:11.440 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-07-10
+2026-01-15 12:37:11.442 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\8\contents
+2026-01-15 12:37:11.519 INFO import - 90 @ 	Bitstream: 828115.pdf
+2026-01-15 12:37:11.567 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:11.568 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:11.584 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:11.789 INFO import - 90 @ 18 8
+2026-01-15 12:37:11.798 INFO import - 90 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\9\dublin_core.xml
+2026-01-15 12:37:11.798 INFO import - 90 @ 	Schema: dc Element: empid Qualifier: none Value: EMP-1029
+2026-01-15 12:37:11.800 INFO import - 90 @ 	Schema: dc Element: hrDocNo Qualifier: none Value: HRDOC-2025-029
+2026-01-15 12:37:11.801 INFO import - 90 @ 	Schema: dc Element: DocType Qualifier: none Value: Appointment Letter
+2026-01-15 12:37:11.803 INFO import - 90 @ 	Schema: dc Element: EmpName Qualifier: none Value: Kavita Rao
+2026-01-15 12:37:11.806 INFO import - 90 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-06-25
+2026-01-15 12:37:11.809 INFO import - 90 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\Hr_industries.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\9\contents
+2026-01-15 12:37:11.891 INFO import - 90 @ 	Bitstream: 828107.pdf
+2026-01-15 12:37:11.939 INFO import - 90 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-15 12:37:11.939 INFO import - 90 @ Processing handle file: handle
+2026-01-15 12:37:11.940 WARNING import - 90 @ It appears there is no handle file -- generating one
+2026-01-15 12:37:12.263 INFO import - 90 @ 19 9
+2026-01-15 12:37:13.761 INFO import - 90 @ Started: 1768460818810
+2026-01-15 12:37:13.762 INFO import - 90 @ Ended: 1768460833759
+2026-01-15 12:37:13.763 INFO import - 90 @ Elapsed time: 14 secs (14949 msecs)
+2026-01-15 12:37:13.765 INFO import - 90 @ The script has completed

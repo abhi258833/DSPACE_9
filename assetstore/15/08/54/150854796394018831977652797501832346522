@@ -1,0 +1,263 @@
+2026-01-14 17:43:46.264 INFO import - 89 @ The script has started
+2026-01-14 17:43:46.267 INFO import - 89 @ Destination collections:
+2026-01-14 17:43:46.272 INFO import - 89 @ Owning Collection: HR
+2026-01-14 17:43:47.835 ERROR import - 89 @ 'D:/techbets_manufacturing/dspace/imports' as defined by the key 'org.dspace.app.batchitemimport.work.dir' in dspace.cfg is not a valid directory
+2026-01-14 17:43:47.855 INFO import - 89 @ Extracting file: 1/ALKA.pdf
+2026-01-14 17:43:47.862 INFO import - 89 @ Extracting file: 1/contents
+2026-01-14 17:43:47.863 INFO import - 89 @ Extracting file: 1/dublin_core.xml
+2026-01-14 17:43:47.864 INFO import - 89 @ Extracting file: 1/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:47.866 INFO import - 89 @ Extracting file: 10/contents
+2026-01-14 17:43:47.877 INFO import - 89 @ Extracting file: 10/dublin_core.xml
+2026-01-14 17:43:47.878 INFO import - 89 @ Extracting file: 10/RAKHI RATHORE.pdf
+2026-01-14 17:43:47.895 INFO import - 89 @ Extracting file: 10/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:47.897 INFO import - 89 @ Extracting file: 11/contents
+2026-01-14 17:43:47.899 INFO import - 89 @ Extracting file: 11/dublin_core.xml
+2026-01-14 17:43:47.899 INFO import - 89 @ Extracting file: 11/RAVI KUMAR.pdf
+2026-01-14 17:43:47.909 INFO import - 89 @ Extracting file: 11/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:47.912 INFO import - 89 @ Extracting file: 12/contents
+2026-01-14 17:43:47.914 INFO import - 89 @ Extracting file: 12/dublin_core.xml
+2026-01-14 17:43:47.916 INFO import - 89 @ Extracting file: 12/SANDEEP KUMAR.pdf
+2026-01-14 17:43:47.929 INFO import - 89 @ Extracting file: 12/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:47.930 INFO import - 89 @ Extracting file: 13/contents
+2026-01-14 17:43:47.930 INFO import - 89 @ Extracting file: 13/dublin_core.xml
+2026-01-14 17:43:47.933 INFO import - 89 @ Extracting file: 13/SARITA.pdf
+2026-01-14 17:43:47.949 INFO import - 89 @ Extracting file: 13/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:47.951 INFO import - 89 @ Extracting file: 14/contents
+2026-01-14 17:43:47.952 INFO import - 89 @ Extracting file: 14/dublin_core.xml
+2026-01-14 17:43:47.953 INFO import - 89 @ Extracting file: 14/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:47.959 INFO import - 89 @ Extracting file: 14/VANDANA NEGI.pdf
+2026-01-14 17:43:48.004 INFO import - 89 @ Extracting file: 15/contents
+2026-01-14 17:43:48.012 INFO import - 89 @ Extracting file: 15/dublin_core.xml
+2026-01-14 17:43:48.015 INFO import - 89 @ Extracting file: 15/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:48.018 INFO import - 89 @ Extracting file: 15/VINOD KUMAR.pdf
+2026-01-14 17:43:48.053 INFO import - 89 @ Extracting file: 2/ANUSHKA SHARMA.pdf
+2026-01-14 17:43:48.096 INFO import - 89 @ Extracting file: 2/contents
+2026-01-14 17:43:48.098 INFO import - 89 @ Extracting file: 2/dublin_core.xml
+2026-01-14 17:43:48.099 INFO import - 89 @ Extracting file: 2/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:48.101 INFO import - 89 @ Extracting file: 3/contents
+2026-01-14 17:43:48.104 INFO import - 89 @ Extracting file: 3/dublin_core.xml
+2026-01-14 17:43:48.106 INFO import - 89 @ Extracting file: 3/GANESH KUMAR MAUYRA.pdf
+2026-01-14 17:43:48.143 INFO import - 89 @ Extracting file: 3/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:48.147 INFO import - 89 @ Extracting file: 4/contents
+2026-01-14 17:43:48.147 INFO import - 89 @ Extracting file: 4/dublin_core.xml
+2026-01-14 17:43:48.149 INFO import - 89 @ Extracting file: 4/KARISHMA.pdf
+2026-01-14 17:43:48.167 INFO import - 89 @ Extracting file: 4/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:48.171 INFO import - 89 @ Extracting file: 5/contents
+2026-01-14 17:43:48.174 INFO import - 89 @ Extracting file: 5/dublin_core.xml
+2026-01-14 17:43:48.177 INFO import - 89 @ Extracting file: 5/MANISH SAINI.pdf
+2026-01-14 17:43:48.197 INFO import - 89 @ Extracting file: 5/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:48.200 INFO import - 89 @ Extracting file: 6/contents
+2026-01-14 17:43:48.201 INFO import - 89 @ Extracting file: 6/dublin_core.xml
+2026-01-14 17:43:48.204 INFO import - 89 @ Extracting file: 6/MOHIT KUMAR.pdf
+2026-01-14 17:43:48.213 INFO import - 89 @ Extracting file: 6/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:48.214 INFO import - 89 @ Extracting file: 7/contents
+2026-01-14 17:43:48.217 INFO import - 89 @ Extracting file: 7/dublin_core.xml
+2026-01-14 17:43:48.218 INFO import - 89 @ Extracting file: 7/NIRMAL.pdf
+2026-01-14 17:43:48.228 INFO import - 89 @ Extracting file: 7/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:48.230 INFO import - 89 @ Extracting file: 8/contents
+2026-01-14 17:43:48.235 INFO import - 89 @ Extracting file: 8/dublin_core.xml
+2026-01-14 17:43:48.237 INFO import - 89 @ Extracting file: 8/PANKAJ HUDDA.pdf
+2026-01-14 17:43:48.247 INFO import - 89 @ Extracting file: 8/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:48.249 INFO import - 89 @ Extracting file: 9/contents
+2026-01-14 17:43:48.254 INFO import - 89 @ Extracting file: 9/dublin_core.xml
+2026-01-14 17:43:48.255 INFO import - 89 @ Extracting file: 9/PRASHANT PATHAK.pdf
+2026-01-14 17:43:48.261 INFO import - 89 @ Extracting file: 9/Thumbnail_TIT_01.jpg
+2026-01-14 17:43:48.309 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\1\dublin_core.xml
+2026-01-14 17:43:48.310 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: ALKA
+2026-01-14 17:43:48.347 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 8
+2026-01-14 17:43:48.356 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2023
+2026-01-14 17:43:48.362 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: MANAGER
+2026-01-14 17:43:48.367 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: CONTRACT BASIS
+2026-01-14 17:43:48.374 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2023-04-10
+2026-01-14 17:43:48.383 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\1\contents
+2026-01-14 17:43:48.635 INFO import - 89 @ 	Bitstream: ALKA.pdf
+2026-01-14 17:43:48.731 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:48.733 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:48.734 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:49.215 INFO import - 89 @ 0 1
+2026-01-14 17:43:49.237 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\10\dublin_core.xml
+2026-01-14 17:43:49.239 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: RAKHI RATHORE
+2026-01-14 17:43:49.247 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 207
+2026-01-14 17:43:49.252 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2025
+2026-01-14 17:43:49.258 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: MANAGER
+2026-01-14 17:43:49.269 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: PERMANENT (REGULAR)
+2026-01-14 17:43:49.275 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2025-01-25
+2026-01-14 17:43:49.281 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\10\contents
+2026-01-14 17:43:49.457 INFO import - 89 @ 	Bitstream: RAKHI RATHORE.pdf
+2026-01-14 17:43:49.523 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:49.523 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:49.524 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:49.768 INFO import - 89 @ 1 10
+2026-01-14 17:43:49.808 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\11\dublin_core.xml
+2026-01-14 17:43:49.810 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: RAVI KUMAR
+2026-01-14 17:43:49.813 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 230
+2026-01-14 17:43:49.819 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2025
+2026-01-14 17:43:49.827 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: MANAGER
+2026-01-14 17:43:49.836 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: PERMANENT (REGULAR)
+2026-01-14 17:43:49.841 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2025-04-01
+2026-01-14 17:43:49.852 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\11\contents
+2026-01-14 17:43:50.317 INFO import - 89 @ 	Bitstream: RAVI KUMAR.pdf
+2026-01-14 17:43:50.512 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:50.514 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:50.515 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:50.892 INFO import - 89 @ 2 11
+2026-01-14 17:43:50.925 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\12\dublin_core.xml
+2026-01-14 17:43:50.926 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: SANDEEP KUMAR
+2026-01-14 17:43:50.930 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 234
+2026-01-14 17:43:50.932 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2025
+2026-01-14 17:43:50.937 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: MANAGER
+2026-01-14 17:43:50.947 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: PERMANENT (REGULAR)
+2026-01-14 17:43:50.962 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2025-04-01
+2026-01-14 17:43:50.966 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\12\contents
+2026-01-14 17:43:51.260 INFO import - 89 @ 	Bitstream: SANDEEP KUMAR.pdf
+2026-01-14 17:43:51.421 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:51.421 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:51.432 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:51.778 INFO import - 89 @ 3 12
+2026-01-14 17:43:51.801 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\13\dublin_core.xml
+2026-01-14 17:43:51.803 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: SARITA
+2026-01-14 17:43:51.808 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 239
+2026-01-14 17:43:51.812 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2025
+2026-01-14 17:43:51.816 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: MANAGER
+2026-01-14 17:43:51.821 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: PERMANENT (REGULAR)
+2026-01-14 17:43:51.825 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2025-04-01
+2026-01-14 17:43:51.827 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\13\contents
+2026-01-14 17:43:51.951 INFO import - 89 @ 	Bitstream: SARITA.pdf
+2026-01-14 17:43:52.014 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:52.014 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:52.015 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:52.233 INFO import - 89 @ 4 13
+2026-01-14 17:43:52.257 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\14\dublin_core.xml
+2026-01-14 17:43:52.257 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: VANDANA NEGI
+2026-01-14 17:43:52.261 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 252
+2026-01-14 17:43:52.262 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2024
+2026-01-14 17:43:52.264 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: GENREAL MANAGER
+2026-01-14 17:43:52.266 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: CONTRACT BASIS
+2026-01-14 17:43:52.269 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2024-04-01
+2026-01-14 17:43:52.272 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\14\contents
+2026-01-14 17:43:52.382 INFO import - 89 @ 	Bitstream: VANDANA NEGI.pdf
+2026-01-14 17:43:52.489 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:52.493 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:52.495 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:52.761 INFO import - 89 @ 5 14
+2026-01-14 17:43:52.779 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\15\dublin_core.xml
+2026-01-14 17:43:52.779 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: VINOD KUMAR
+2026-01-14 17:43:52.782 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 253
+2026-01-14 17:43:52.785 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2024
+2026-01-14 17:43:52.788 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: GENREAL MANAGER
+2026-01-14 17:43:52.791 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: CONTRACT BASIS
+2026-01-14 17:43:52.793 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2024-04-01
+2026-01-14 17:43:52.795 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\15\contents
+2026-01-14 17:43:52.923 INFO import - 89 @ 	Bitstream: VINOD KUMAR.pdf
+2026-01-14 17:43:52.990 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:52.991 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:52.992 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:53.211 INFO import - 89 @ 6 15
+2026-01-14 17:43:53.236 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\2\dublin_core.xml
+2026-01-14 17:43:53.237 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: ANUSHKA SHARMA
+2026-01-14 17:43:53.239 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 9
+2026-01-14 17:43:53.239 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2024
+2026-01-14 17:43:53.242 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: SUPERVISOR
+2026-01-14 17:43:53.243 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: CONTRACT BASIS
+2026-01-14 17:43:53.247 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2024-04-01
+2026-01-14 17:43:53.254 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\2\contents
+2026-01-14 17:43:53.756 INFO import - 89 @ 	Bitstream: ANUSHKA SHARMA.pdf
+2026-01-14 17:43:53.868 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:53.869 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:53.871 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:54.173 INFO import - 89 @ 7 2
+2026-01-14 17:43:54.190 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\3\dublin_core.xml
+2026-01-14 17:43:54.191 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: GANESH KUMAR MAUYRA
+2026-01-14 17:43:54.192 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 29
+2026-01-14 17:43:54.194 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2025
+2026-01-14 17:43:54.196 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: MANAGER
+2026-01-14 17:43:54.199 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: PERMANENT (REGULAR)
+2026-01-14 17:43:54.201 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2025-01-25
+2026-01-14 17:43:54.204 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\3\contents
+2026-01-14 17:43:54.347 INFO import - 89 @ 	Bitstream: GANESH KUMAR MAUYRA.pdf
+2026-01-14 17:43:54.426 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:54.427 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:54.428 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:54.655 INFO import - 89 @ 8 3
+2026-01-14 17:43:54.669 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\4\dublin_core.xml
+2026-01-14 17:43:54.671 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: KARISHMA
+2026-01-14 17:43:54.673 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 54
+2026-01-14 17:43:54.675 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2025
+2026-01-14 17:43:54.677 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: DIRECTOR
+2026-01-14 17:43:54.678 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: PERMANENT (REGULAR)
+2026-01-14 17:43:54.679 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2025-01-25
+2026-01-14 17:43:54.682 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\4\contents
+2026-01-14 17:43:54.820 INFO import - 89 @ 	Bitstream: KARISHMA.pdf
+2026-01-14 17:43:54.890 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:54.890 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:54.891 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:55.089 INFO import - 89 @ 9 4
+2026-01-14 17:43:55.103 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\5\dublin_core.xml
+2026-01-14 17:43:55.105 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: MANISH SAINI
+2026-01-14 17:43:55.107 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 75
+2026-01-14 17:43:55.109 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2025
+2026-01-14 17:43:55.110 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: GENREAL MANAGER
+2026-01-14 17:43:55.111 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: PERMANENT (REGULAR)
+2026-01-14 17:43:55.114 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2025-01-25
+2026-01-14 17:43:55.115 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\5\contents
+2026-01-14 17:43:55.225 INFO import - 89 @ 	Bitstream: MANISH SAINI.pdf
+2026-01-14 17:43:55.286 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:55.287 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:55.288 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:55.485 INFO import - 89 @ 10 5
+2026-01-14 17:43:55.499 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\6\dublin_core.xml
+2026-01-14 17:43:55.500 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: MOHIT KUMAR
+2026-01-14 17:43:55.503 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 79
+2026-01-14 17:43:55.504 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2025
+2026-01-14 17:43:55.506 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: GENREAL MANAGER
+2026-01-14 17:43:55.508 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: PERMANENT (REGULAR)
+2026-01-14 17:43:55.509 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2025-01-25
+2026-01-14 17:43:55.511 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\6\contents
+2026-01-14 17:43:55.601 INFO import - 89 @ 	Bitstream: MOHIT KUMAR.pdf
+2026-01-14 17:43:55.657 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:55.659 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:55.659 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:55.869 INFO import - 89 @ 11 6
+2026-01-14 17:43:55.883 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\7\dublin_core.xml
+2026-01-14 17:43:55.884 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: NIRMAL
+2026-01-14 17:43:55.887 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 90
+2026-01-14 17:43:55.888 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2025
+2026-01-14 17:43:55.890 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: MANAGER
+2026-01-14 17:43:55.892 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: CONTRACT BASIS
+2026-01-14 17:43:55.893 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2025-01-25
+2026-01-14 17:43:55.894 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\7\contents
+2026-01-14 17:43:56.010 INFO import - 89 @ 	Bitstream: NIRMAL.pdf
+2026-01-14 17:43:56.077 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:56.077 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:56.078 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:56.266 INFO import - 89 @ 12 7
+2026-01-14 17:43:56.282 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\8\dublin_core.xml
+2026-01-14 17:43:56.284 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: PANKAJ HUDDA
+2026-01-14 17:43:56.286 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 93
+2026-01-14 17:43:56.287 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2025
+2026-01-14 17:43:56.289 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: MANAGER
+2026-01-14 17:43:56.291 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: CONTRACT BASIS
+2026-01-14 17:43:56.293 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2025-01-25
+2026-01-14 17:43:56.295 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\8\contents
+2026-01-14 17:43:56.397 INFO import - 89 @ 	Bitstream: PANKAJ HUDDA.pdf
+2026-01-14 17:43:56.457 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:56.457 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:56.457 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:56.654 INFO import - 89 @ 13 8
+2026-01-14 17:43:56.662 INFO import - 89 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\9\dublin_core.xml
+2026-01-14 17:43:56.663 INFO import - 89 @ 	Schema: dc Element: employeename Qualifier: none Value: PRASHANT PATHAK
+2026-01-14 17:43:56.665 INFO import - 89 @ 	Schema: dc Element: employeecode Qualifier: none Value: 206
+2026-01-14 17:43:56.666 INFO import - 89 @ 	Schema: dc Element: joiningyear Qualifier: none Value: 2025
+2026-01-14 17:43:56.669 INFO import - 89 @ 	Schema: dc Element: post Qualifier: none Value: MANAGER
+2026-01-14 17:43:56.670 INFO import - 89 @ 	Schema: dc Element: employeetype Qualifier: none Value: PERMANENT (REGULAR)
+2026-01-14 17:43:56.671 INFO import - 89 @ 	Schema: dc Element: date Qualifier: created Value: 2025-01-25
+2026-01-14 17:43:56.673 INFO import - 89 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\STAFF DOCUMENTS (2).zip-75c3ab94-832e-4d84-9b5c-10b046200c09\9\contents
+2026-01-14 17:43:56.778 INFO import - 89 @ 	Bitstream: PRASHANT PATHAK.pdf
+2026-01-14 17:43:56.828 INFO import - 89 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 17:43:56.828 INFO import - 89 @ Processing handle file: handle
+2026-01-14 17:43:56.829 WARNING import - 89 @ It appears there is no handle file -- generating one
+2026-01-14 17:43:56.986 INFO import - 89 @ 14 9
+2026-01-14 17:43:58.568 INFO import - 89 @ Started: 1768392826264
+2026-01-14 17:43:58.568 INFO import - 89 @ Ended: 1768392838568
+2026-01-14 17:43:58.569 INFO import - 89 @ Elapsed time: 12 secs (12304 msecs)
+2026-01-14 17:43:58.571 INFO import - 89 @ The script has completed

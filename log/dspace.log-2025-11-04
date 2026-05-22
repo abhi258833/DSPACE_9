@@ -1,0 +1,223 @@
+2025-11-04 10:48:54,833 INFO  unknown unknown org.dspace.app.sitemap.GenerateSitemaps @ anonymous::write_sitemap:type=html,num_files=1,communities=1,collections=1,items=177
+2025-11-04 10:48:55,171 INFO  unknown unknown org.dspace.app.sitemap.GenerateSitemaps @ anonymous::write_sitemap:type=html,num_files=1,communities=1,collections=1,items=177
+2025-11-04 10:48:55,179 INFO  unknown unknown org.dspace.app.solrdatabaseresync.SolrDatabaseResyncCli @ Starting Item resync of Solr and Database...
+2025-11-04 10:54:31,150 WARN  unknown unknown org.dspace.app.rest.security.jwt.JWTTokenHandler @ 0:0:0:0:0:0:0:1 tried to use an expired or non-valid token
+2025-11-04 10:54:31,150 INFO  unknown 31006f97-9cab-4783-96bd-44a7317d9cf0 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:54:35,492 WARN  unknown unknown org.dspace.app.rest.security.jwt.JWTTokenHandler @ 0:0:0:0:0:0:0:1 tried to use an expired or non-valid token
+2025-11-04 10:54:35,494 INFO  unknown b09d6629-e5e1-4c71-a269-9f1b6bfb2748 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:54:52,606 WARN  unknown unknown org.dspace.app.rest.security.jwt.JWTTokenHandler @ 0:0:0:0:0:0:0:1 tried to use an expired or non-valid token
+2025-11-04 10:54:52,609 WARN  unknown unknown org.dspace.app.rest.security.jwt.JWTTokenHandler @ 0:0:0:0:0:0:0:1 tried to use an expired or non-valid token
+2025-11-04 10:54:54,813 INFO  unknown 25919b1d-a7a7-4976-8c27-cab7568ad161 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:54:54,819 INFO  unknown 5c7e9913-c6e4-4a46-aa99-2bddd2561a87 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/security/csrf] originated from http://localhost:4000/
+2025-11-04 10:54:54,830 INFO  unknown 5e0e1aae-8071-43b9-915a-5f406c97e93d org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:54:54,832 INFO  unknown 599f6fd6-3cc6-427c-b895-dc5b70d7b41c org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/security/csrf] originated from http://localhost:4000/
+2025-11-04 10:54:54,837 INFO  unknown 7bc64800-32c3-4cec-a191-4f66042480e6 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:54:54,843 INFO  unknown bd85ef9d-acbb-4b30-bb0b-266fe0667e18 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:46,069 INFO  unknown 85945c6d-ced3-409b-80f1-e96cda546885 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/security/csrf] originated from http://localhost:4000/
+2025-11-04 10:56:46,082 INFO  unknown unknown org.dspace.authenticate.PasswordAuthentication @ anonymous::authenticate:attempting password auth of user=admin@dspace.com
+2025-11-04 10:56:46,085 INFO  unknown unknown org.dspace.authenticate.PasswordAuthentication @ admin@dspace.com::authenticate:type=PasswordAuthentication
+2025-11-04 10:56:46,086 INFO  unknown unknown org.dspace.eperson.EPersonServiceImpl @ admin@dspace.com::update_eperson:eperson_id=75c3ab94-832e-4d84-9b5c-10b046200c09
+2025-11-04 10:56:46,092 INFO  unknown unknown org.dspace.eperson.EPersonServiceImpl @ Audit log created for EPerson update: ID = 75c3ab94-832e-4d84-9b5c-10b046200c09
+2025-11-04 10:56:46,092 INFO  unknown unknown org.dspace.app.rest.security.EPersonRestAuthenticationProvider @ admin@dspace.com::login:type=explicit
+2025-11-04 10:56:46,107 ERROR unknown unknown org.dspace.app.rest.security.EPersonRestAuthenticationProvider @ An error occurs performing post logged in action
+java.lang.IllegalArgumentException: No such metadata schema: person
+	at org.dspace.content.ItemServiceImpl.findArchivedByMetadataField(ItemServiceImpl.java:1526) ~[dspace-api-8.1.jar:8.1]
+	at org.dspace.content.ItemServiceImpl.findArchivedByMetadataField(ItemServiceImpl.java:1544) ~[dspace-api-8.1.jar:8.1]
+	at org.dspace.app.rest.login.impl.ResearcherProfileAutomaticClaim.findClaimableProfile(ResearcherProfileAutomaticClaim.java:122) ~[dspace-server-webapp-8.1.jar:8.1]
+	at org.dspace.app.rest.login.impl.ResearcherProfileAutomaticClaim.claimProfile(ResearcherProfileAutomaticClaim.java:103) ~[dspace-server-webapp-8.1.jar:8.1]
+	at org.dspace.app.rest.login.impl.ResearcherProfileAutomaticClaim.loggedIn(ResearcherProfileAutomaticClaim.java:87) ~[dspace-server-webapp-8.1.jar:8.1]
+	at org.dspace.app.rest.security.EPersonRestAuthenticationProvider.authenticateNewLogin(EPersonRestAuthenticationProvider.java:140) ~[dspace-server-webapp-8.1.jar:8.1]
+	at org.dspace.app.rest.security.EPersonRestAuthenticationProvider.authenticate(EPersonRestAuthenticationProvider.java:88) ~[dspace-server-webapp-8.1.jar:8.1]
+	at org.springframework.security.authentication.ProviderManager.authenticate(ProviderManager.java:182) ~[spring-security-core-6.4.2.jar:6.4.2]
+	at org.dspace.app.rest.security.StatelessLoginFilter.attemptAuthentication(StatelessLoginFilter.java:85) ~[dspace-server-webapp-8.1.jar:8.1]
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:231) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:221) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.dspace.app.rest.security.StatelessAuthenticationFilter.doFilterInternal(StatelessAuthenticationFilter.java:105) ~[dspace-server-webapp-8.1.jar:8.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.csrf.CsrfFilter.doFilterInternal(CsrfFilter.java:131) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243) ~[spring-webmvc-6.2.2.jar:6.2.2]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) [spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) [spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:238) [spring-security-config-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362) [spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278) [spring-web-6.2.2.jar:6.2.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) [catalina.jar:10.1.36]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) [catalina.jar:10.1.36]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) [spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.2.2.jar:6.2.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) [catalina.jar:10.1.36]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) [catalina.jar:10.1.36]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:114) [spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.2.2.jar:6.2.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) [catalina.jar:10.1.36]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) [catalina.jar:10.1.36]
+	at org.springframework.boot.web.servlet.support.ErrorPageFilter.doFilter(ErrorPageFilter.java:124) [spring-boot-3.4.2.jar:3.4.2]
+	at org.springframework.boot.web.servlet.support.ErrorPageFilter$1.doFilterInternal(ErrorPageFilter.java:99) [spring-boot-3.4.2.jar:3.4.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.boot.web.servlet.support.ErrorPageFilter.doFilter(ErrorPageFilter.java:117) [spring-boot-3.4.2.jar:3.4.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) [catalina.jar:10.1.36]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) [catalina.jar:10.1.36]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) [spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.2.2.jar:6.2.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) [catalina.jar:10.1.36]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) [catalina.jar:10.1.36]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101) [spring-web-6.2.2.jar:6.2.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) [catalina.jar:10.1.36]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) [catalina.jar:10.1.36]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) [catalina.jar:10.1.36]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) [catalina.jar:10.1.36]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) [catalina.jar:10.1.36]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) [catalina.jar:10.1.36]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) [catalina.jar:10.1.36]
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:663) [catalina.jar:10.1.36]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) [catalina.jar:10.1.36]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) [catalina.jar:10.1.36]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) [tomcat-coyote.jar:10.1.36]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) [tomcat-coyote.jar:10.1.36]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905) [tomcat-coyote.jar:10.1.36]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1743) [tomcat-coyote.jar:10.1.36]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) [tomcat-coyote.jar:10.1.36]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) [tomcat-util.jar:10.1.36]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) [tomcat-util.jar:10.1.36]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) [tomcat-util.jar:10.1.36]
+	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
+2025-11-04 10:56:46,114 INFO  unknown unknown org.dspace.eperson.EPersonServiceImpl @ admin@dspace.com::update_eperson:eperson_id=75c3ab94-832e-4d84-9b5c-10b046200c09
+2025-11-04 10:56:46,116 INFO  unknown unknown org.dspace.eperson.EPersonServiceImpl @ Audit log created for EPerson update: ID = 75c3ab94-832e-4d84-9b5c-10b046200c09
+2025-11-04 10:56:46,141 INFO  unknown 9c1bf9ac-bfa7-464d-8b01-6836ee1da873 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/security/csrf] originated from http://localhost:4000/
+2025-11-04 10:56:46,202 INFO  unknown 981b6910-05db-4029-8c50-41b31e0f6b6c org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:46,211 INFO  unknown ab7f97fd-32c7-4b41-b734-f2f8577079ba org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:46,217 INFO  unknown 70575ede-fe66-415a-8731-bcc948f22850 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:46,220 INFO  unknown 0524a63d-597d-40d3-978c-68b4afadc36c org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:46,936 INFO  unknown 339f211b-6e0a-4ff5-a1fe-9d0883a940a4 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/security/csrf] originated from http://localhost:4000/
+2025-11-04 10:56:46,944 INFO  unknown a4a3cb95-b169-461a-a72d-4eba5e763baa org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/security/csrf] originated from http://localhost:4000/
+2025-11-04 10:56:46,948 INFO  unknown bd769b57-9d83-4e7f-a843-3e9ee62486ed org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:46,963 INFO  unknown f3a9d162-4164-4e5d-b107-4aec619b1503 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:46,970 INFO  unknown 39d453fd-f43f-4c35-ba89-4476cc9f7105 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:46,995 INFO  unknown 16db7d04-c335-4a0d-a06f-e2c80ceabd21 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:47,007 INFO  unknown 1637cf3b-fa10-4c29-9fdf-216c3e23c2a7 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:47,029 INFO  unknown cf97a6b8-15a2-4b9c-ba51-62954d5be2a9 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:47,031 INFO  unknown 86cdca6c-7c2e-4fb3-bd99-61072be21189 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:47,046 INFO  unknown 3f8a2b19-fddf-45a3-865a-3c8aba93661c org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:47,046 INFO  unknown e60139e6-3b0c-413c-8b9e-fae04f44cffc org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:47,058 INFO  unknown 378ad1cc-a907-4a97-9935-3327f0fd3467 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:47,059 INFO  unknown 164abdd4-bac6-4f00-9e72-60322197658e org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09] originated from http://localhost:4000/
+2025-11-04 10:56:47,059 INFO  unknown 7b93e791-b7f5-4bc7-bc94-bbdc4ad4a4fe org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:47,070 INFO  unknown d13beac5-075b-4358-b1c7-a80eff722917 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:47,072 INFO  unknown 633714bd-aa61-4bae-9982-c67264d09331 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:47,081 INFO  unknown acd0cd19-05fb-494a-8985-9837dbb74109 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:47,109 INFO  unknown 8e55e1b1-0660-4543-abb3-7b51f4456407 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:47,128 INFO  unknown a0ac5585-318c-4d31-9467-c23dd8cea55d org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:47,173 INFO  unknown a2317f93-db1c-48aa-9d68-f871a402962e org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:47,185 INFO  unknown dc5613c6-b797-4a0e-8556-de498ca28b2a org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/discover/search/objects] originated from http://localhost:4000/
+2025-11-04 10:56:47,185 INFO  unknown f84f4f55-53c2-40a2-bfd3-f8bfaad15991 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:47,366 INFO  unknown 72e8f6f9-1cb2-4027-aa33-99c5bb3f2fe1 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/discover/search/objects] originated from http://localhost:4000/
+2025-11-04 10:56:47,560 INFO  unknown 20c43089-39fe-4071-a9e2-996330075dc2 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/discover/search/objects] originated from http://localhost:4000/
+2025-11-04 10:56:47,714 INFO  unknown 9a95b92d-88c4-4f5f-b824-f301ca29b952 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/discover/search/objects] originated from http://localhost:4000/
+2025-11-04 10:56:50,452 INFO  unknown b2ca5c22-3426-40d1-85e3-a730ba78b2fd org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:50,452 INFO  unknown d85a917a-34ed-46b6-a977-56587b177e56 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/security/csrf] originated from http://localhost:4000/
+2025-11-04 10:56:50,458 INFO  unknown 99ba7f11-1f9a-4b4d-a0d9-15ec75e1c35b org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/security/csrf] originated from http://localhost:4000/
+2025-11-04 10:56:50,460 INFO  unknown c47ffbf2-e3fc-410e-93bb-90da8dee5482 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:50,469 INFO  unknown 0d0865a9-1ef1-4f30-8adc-a0e534765926 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:50,476 INFO  unknown 52b0e793-1df2-42cd-aea8-4a2e3eff5690 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:50,483 INFO  unknown 71dedc41-2f43-4353-a4a1-d59cdbfa8e24 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:50,490 INFO  unknown 61631509-db89-40bf-af56-16627abb5db2 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:50,523 INFO  unknown 4bb42d91-3a47-4e6a-a663-7ff3d01f7d0c org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:50,531 INFO  unknown 66893546-1640-4236-90be-ba50db9e1148 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:50,532 INFO  unknown 29177315-7f03-411b-b66b-822ebcd87a3f org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:50,540 INFO  unknown 70ac4695-43f6-46fd-a9e3-5f640121aae5 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:50,542 INFO  unknown ef1c4cb0-c293-4080-8277-622eba4900c7 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:50,548 INFO  unknown fe344721-6e0f-405e-9906-8fc7e2c17ee1 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:56:50,552 INFO  unknown 628b5317-46fc-4f9b-af6a-c585e4233bab org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:50,563 INFO  unknown 2a5513a6-0dee-4103-b612-3d2ee82c5a3a org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:50,573 INFO  unknown a6817703-1985-463b-ac4c-55649999db4b org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09] originated from http://localhost:4000/
+2025-11-04 10:56:50,573 INFO  unknown c98ba602-bfee-4ce7-9e3a-532b7d25f711 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:50,583 INFO  unknown 398dcd47-9c98-439a-8ffd-f2a99504ae0b org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:50,593 INFO  unknown 9a35c35b-6cd6-4a3f-90b9-6f9d9b558214 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:50,603 INFO  unknown 28af52ef-5636-4066-b4c1-bbd5b60f80ee org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:56:50,740 INFO  unknown 4336e87b-3612-4c3d-a9f7-355e709cf0c1 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/discover/search/objects] originated from http://localhost:4000/
+2025-11-04 10:56:50,749 INFO  unknown bb7df92e-2d5b-4ff6-a0ea-c5a821c38209 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/audits] originated from http://localhost:4000/
+2025-11-04 10:56:50,931 INFO  unknown 5bd21cc1-2590-4e4d-b894-d17487989a41 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/discover/search/objects] originated from http://localhost:4000/
+2025-11-04 10:56:51,127 INFO  unknown 524f8f34-0532-4e6b-bd4d-7d8321bf2b38 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/discover/search/objects] originated from http://localhost:4000/
+2025-11-04 10:56:51,296 INFO  unknown ee726034-3814-4958-a12e-1b0292530a09 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/discover/search/objects] originated from http://localhost:4000/
+2025-11-04 10:57:10,025 WARN  unknown bb7df92e-2d5b-4ff6-a0ea-c5a821c38209 org.springframework.data.web.config.SpringDataJacksonConfiguration$PageModule$WarningLoggingModifier @ Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-11-04 10:57:10,099 INFO  unknown 9f2d05a2-05e0-49cb-96fb-7817be6c4c24 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/audits] originated from http://localhost:4000/
+2025-11-04 10:57:52,131 INFO  unknown 8bc6c099-2334-41f7-87e8-4ee52c6d16a7 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/audits] originated from http://localhost:4000/
+2025-11-04 10:57:56,908 INFO  unknown 703b583d-53b1-42a8-a8f2-fd81793cb557 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/audits] originated from http://localhost:4000/
+2025-11-04 10:58:01,483 INFO  unknown 3a4f952c-42de-4ec9-8e0e-7ef1836be4e4 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/audits] originated from http://localhost:4000/
+2025-11-04 10:58:03,034 INFO  unknown d6740110-ea88-4235-b547-efd590c62a17 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/audits] originated from http://localhost:4000/
+2025-11-04 10:58:05,418 INFO  unknown 6cd0b4be-482d-48e3-a014-f9f78ef88457 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/audits] originated from http://localhost:4000/
+2025-11-04 10:58:46,030 INFO  unknown b064a4f7-4712-4683-bf26-f7e41982b767 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:58:46,082 INFO  unknown 53d15cb6-5fe7-4e9b-a9c0-193dd398d70b org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:58:46,103 INFO  unknown be0f3426-f27b-4e1b-8f18-86598e79686d org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/discover/search/objects] originated from http://localhost:4000/
+2025-11-04 10:58:57,388 INFO  unknown c9e81016-df21-45c0-8d63-e32535616a2a org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:58:57,388 INFO  unknown c62ba380-c97b-4000-b7d7-ab323b18e082 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/security/csrf] originated from http://localhost:4000/
+2025-11-04 10:58:57,393 INFO  unknown 7c318cd4-4faa-4644-859d-bf14b86c8bc0 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/security/csrf] originated from http://localhost:4000/
+2025-11-04 10:58:57,397 INFO  unknown 97bdbc49-7c52-48f5-bee4-f7270ac3720a org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:58:57,406 INFO  unknown 6af21f55-254e-48ae-8a52-3c6867810cd4 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:58:57,412 INFO  unknown a8ab178c-87e5-47a2-bf42-82e10d9b8eb6 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:58:57,419 INFO  unknown 9b09abc9-8195-433c-84d3-f96e35ece959 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:58:57,426 INFO  unknown c86e715b-aacf-4cf2-8336-70bf9806ec90 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:58:57,453 INFO  unknown 5bf1ecf1-8bb2-4f34-b857-e98c0154e7a3 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:58:57,461 INFO  unknown d50fc6d6-efdb-48bc-b2b9-48e21301468b org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:58:57,461 INFO  unknown be9a5fc5-7c5f-44fe-8b8f-523065ebb213 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:58:57,470 INFO  unknown 9e6e5ad5-8fe5-4e8e-b62a-bf534346c8b3 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:58:57,472 INFO  unknown abb36fec-d502-48e3-a8d1-a962c8f50a98 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:58:57,478 INFO  unknown 1b79a30a-cd37-4c95-bc33-dcb2b39a8241 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/authn/status] originated from http://localhost:4000/
+2025-11-04 10:58:57,481 INFO  unknown 89d0796e-b6b0-4ef6-a1c9-422ef110dc69 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:58:57,489 INFO  unknown a482f9e1-246b-4660-8ba6-70feb765b88d org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:58:57,500 INFO  unknown b4e3aa9a-6edd-4a91-8dd8-228025fd6e7a org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:58:57,502 INFO  unknown e7b1c484-6916-4252-9fa2-ab29e7d7049e org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09] originated from http://localhost:4000/
+2025-11-04 10:58:57,508 INFO  unknown 1989621e-e706-4996-a6bd-0df28cb1a017 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:58:57,517 INFO  unknown d9e87b14-2b45-4d1c-9efe-72060d87e7d7 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:58:57,523 INFO  unknown a8aeaf4c-65e0-4f5d-bd5b-1c002923160b org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/eperson/epersons/75c3ab94-832e-4d84-9b5c-10b046200c09/groups] originated from http://localhost:4000/
+2025-11-04 10:58:57,639 INFO  unknown 7eb97265-ea04-4ebb-ae15-4028c4086c87 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/discover/search/objects] originated from http://localhost:4000/
+2025-11-04 10:58:57,647 INFO  unknown b80a4826-6d6e-48b4-a53f-95826e83e273 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/audits] originated from http://localhost:4000/
+2025-11-04 10:58:57,662 INFO  unknown ef7711cc-6552-499d-8122-53c66eb21ec9 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/audits] originated from http://localhost:4000/
+2025-11-04 10:58:57,783 INFO  unknown 080e406b-d84f-4830-bce5-81f4e4863ae6 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/discover/search/objects] originated from http://localhost:4000/
+2025-11-04 10:58:57,918 INFO  unknown 4e86df44-850d-437c-a1c4-1844cb787db1 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/discover/search/objects] originated from http://localhost:4000/
+2025-11-04 10:58:58,038 INFO  unknown fa08348d-74dd-4e6f-bc8d-4e2863d175e4 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/discover/search/objects] originated from http://localhost:4000/
+2025-11-04 11:11:39,563 INFO  unknown 276e7878-fc99-4567-961a-be61555d2edc org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/audits] originated from http://localhost:4000/
+2025-11-04 11:11:42,808 INFO  unknown d13144d7-2db4-4bf3-8cc3-b0434e127387 org.dspace.app.rest.utils.DSpaceAPIRequestLoggingFilter @ Before request [GET /server/api/audits] originated from http://localhost:4000/

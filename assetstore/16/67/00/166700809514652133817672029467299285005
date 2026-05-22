@@ -1,0 +1,328 @@
+2026-01-14 15:37:21.375 INFO import - 88 @ The script has started
+2026-01-14 15:37:21.378 INFO import - 88 @ Destination collections:
+2026-01-14 15:37:21.381 INFO import - 88 @ Owning Collection: LEGAL
+2026-01-14 15:37:22.074 ERROR import - 88 @ 'D:/techbets_manufacturing/dspace/imports' as defined by the key 'org.dspace.app.batchitemimport.work.dir' in dspace.cfg is not a valid directory
+2026-01-14 15:37:22.156 INFO import - 88 @ Extracting file: 1/contents
+2026-01-14 15:37:22.159 INFO import - 88 @ Extracting file: 1/dublin_core.xml
+2026-01-14 15:37:22.161 INFO import - 88 @ Extracting file: 1/legal.pdf
+2026-01-14 15:37:22.179 INFO import - 88 @ Extracting file: 1/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.180 INFO import - 88 @ Extracting file: 10/contents
+2026-01-14 15:37:22.181 INFO import - 88 @ Extracting file: 10/dublin_core.xml
+2026-01-14 15:37:22.184 INFO import - 88 @ Extracting file: 10/legal.pdf
+2026-01-14 15:37:22.202 INFO import - 88 @ Extracting file: 10/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.204 INFO import - 88 @ Extracting file: 11/contents
+2026-01-14 15:37:22.206 INFO import - 88 @ Extracting file: 11/dublin_core.xml
+2026-01-14 15:37:22.207 INFO import - 88 @ Extracting file: 11/legal2.pdf
+2026-01-14 15:37:22.226 INFO import - 88 @ Extracting file: 11/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.229 INFO import - 88 @ Extracting file: 12/contents
+2026-01-14 15:37:22.231 INFO import - 88 @ Extracting file: 12/dublin_core.xml
+2026-01-14 15:37:22.234 INFO import - 88 @ Extracting file: 12/legal3.pdf
+2026-01-14 15:37:22.285 INFO import - 88 @ Extracting file: 12/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.287 INFO import - 88 @ Extracting file: 13/contents
+2026-01-14 15:37:22.289 INFO import - 88 @ Extracting file: 13/dublin_core.xml
+2026-01-14 15:37:22.291 INFO import - 88 @ Extracting file: 13/legal.pdf
+2026-01-14 15:37:22.317 INFO import - 88 @ Extracting file: 13/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.319 INFO import - 88 @ Extracting file: 14/contents
+2026-01-14 15:37:22.321 INFO import - 88 @ Extracting file: 14/dublin_core.xml
+2026-01-14 15:37:22.323 INFO import - 88 @ Extracting file: 14/legal2.pdf
+2026-01-14 15:37:22.337 INFO import - 88 @ Extracting file: 14/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.338 INFO import - 88 @ Extracting file: 15/contents
+2026-01-14 15:37:22.377 INFO import - 88 @ Extracting file: 15/dublin_core.xml
+2026-01-14 15:37:22.379 INFO import - 88 @ Extracting file: 15/legal3.pdf
+2026-01-14 15:37:22.434 INFO import - 88 @ Extracting file: 15/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.437 INFO import - 88 @ Extracting file: 16/contents
+2026-01-14 15:37:22.439 INFO import - 88 @ Extracting file: 16/dublin_core.xml
+2026-01-14 15:37:22.439 INFO import - 88 @ Extracting file: 16/legal.pdf
+2026-01-14 15:37:22.464 INFO import - 88 @ Extracting file: 16/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.467 INFO import - 88 @ Extracting file: 17/contents
+2026-01-14 15:37:22.469 INFO import - 88 @ Extracting file: 17/dublin_core.xml
+2026-01-14 15:37:22.471 INFO import - 88 @ Extracting file: 17/legal2.pdf
+2026-01-14 15:37:22.488 INFO import - 88 @ Extracting file: 17/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.490 INFO import - 88 @ Extracting file: 18/contents
+2026-01-14 15:37:22.492 INFO import - 88 @ Extracting file: 18/dublin_core.xml
+2026-01-14 15:37:22.494 INFO import - 88 @ Extracting file: 18/legal3.pdf
+2026-01-14 15:37:22.549 INFO import - 88 @ Extracting file: 18/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.552 INFO import - 88 @ Extracting file: 19/contents
+2026-01-14 15:37:22.553 INFO import - 88 @ Extracting file: 19/dublin_core.xml
+2026-01-14 15:37:22.555 INFO import - 88 @ Extracting file: 19/legal.pdf
+2026-01-14 15:37:22.574 INFO import - 88 @ Extracting file: 19/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.576 INFO import - 88 @ Extracting file: 2/contents
+2026-01-14 15:37:22.578 INFO import - 88 @ Extracting file: 2/dublin_core.xml
+2026-01-14 15:37:22.580 INFO import - 88 @ Extracting file: 2/legal2.pdf
+2026-01-14 15:37:22.592 INFO import - 88 @ Extracting file: 2/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.595 INFO import - 88 @ Extracting file: 20/contents
+2026-01-14 15:37:22.597 INFO import - 88 @ Extracting file: 20/dublin_core.xml
+2026-01-14 15:37:22.598 INFO import - 88 @ Extracting file: 20/legal2.pdf
+2026-01-14 15:37:22.618 INFO import - 88 @ Extracting file: 20/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.619 INFO import - 88 @ Extracting file: 3/contents
+2026-01-14 15:37:22.622 INFO import - 88 @ Extracting file: 3/dublin_core.xml
+2026-01-14 15:37:22.623 INFO import - 88 @ Extracting file: 3/legal3.pdf
+2026-01-14 15:37:22.671 INFO import - 88 @ Extracting file: 3/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.673 INFO import - 88 @ Extracting file: 4/contents
+2026-01-14 15:37:22.675 INFO import - 88 @ Extracting file: 4/dublin_core.xml
+2026-01-14 15:37:22.678 INFO import - 88 @ Extracting file: 4/legal.pdf
+2026-01-14 15:37:22.700 INFO import - 88 @ Extracting file: 4/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.702 INFO import - 88 @ Extracting file: 5/contents
+2026-01-14 15:37:22.703 INFO import - 88 @ Extracting file: 5/dublin_core.xml
+2026-01-14 15:37:22.704 INFO import - 88 @ Extracting file: 5/legal2.pdf
+2026-01-14 15:37:22.717 INFO import - 88 @ Extracting file: 5/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.718 INFO import - 88 @ Extracting file: 6/contents
+2026-01-14 15:37:22.720 INFO import - 88 @ Extracting file: 6/dublin_core.xml
+2026-01-14 15:37:22.721 INFO import - 88 @ Extracting file: 6/legal3.pdf
+2026-01-14 15:37:22.768 INFO import - 88 @ Extracting file: 6/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.770 INFO import - 88 @ Extracting file: 7/contents
+2026-01-14 15:37:22.772 INFO import - 88 @ Extracting file: 7/dublin_core.xml
+2026-01-14 15:37:22.774 INFO import - 88 @ Extracting file: 7/legal.pdf
+2026-01-14 15:37:22.801 INFO import - 88 @ Extracting file: 7/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.803 INFO import - 88 @ Extracting file: 8/contents
+2026-01-14 15:37:22.805 INFO import - 88 @ Extracting file: 8/dublin_core.xml
+2026-01-14 15:37:22.806 INFO import - 88 @ Extracting file: 8/legal2.pdf
+2026-01-14 15:37:22.819 INFO import - 88 @ Extracting file: 8/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.820 INFO import - 88 @ Extracting file: 9/contents
+2026-01-14 15:37:22.821 INFO import - 88 @ Extracting file: 9/dublin_core.xml
+2026-01-14 15:37:22.821 INFO import - 88 @ Extracting file: 9/legal3.pdf
+2026-01-14 15:37:22.861 INFO import - 88 @ Extracting file: 9/Thumbnail_TIT_01.jpg
+2026-01-14 15:37:22.921 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\1\dublin_core.xml
+2026-01-14 15:37:22.921 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: Alpha Engineering Pvt. Ltd.
+2026-01-14 15:37:22.923 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 1,20,000
+2026-01-14 15:37:22.953 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Rohit Verma
+2026-01-14 15:37:22.958 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Active
+2026-01-14 15:37:22.963 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-03-16
+2026-01-14 15:37:22.965 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\1\contents
+2026-01-14 15:37:23.123 INFO import - 88 @ 	Bitstream: legal.pdf
+2026-01-14 15:37:23.187 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:23.187 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:23.187 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:23.325 INFO import - 88 @ 0 1
+2026-01-14 15:37:23.338 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\10\dublin_core.xml
+2026-01-14 15:37:23.338 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: Titan Industrial Solutions
+2026-01-14 15:37:23.340 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 1,50,000
+2026-01-14 15:37:23.341 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Divya Kapoor
+2026-01-14 15:37:23.341 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Expired
+2026-01-14 15:37:23.343 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-05-20
+2026-01-14 15:37:23.345 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\10\contents
+2026-01-14 15:37:23.445 INFO import - 88 @ 	Bitstream: legal.pdf
+2026-01-14 15:37:23.503 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:23.503 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:23.504 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:23.630 INFO import - 88 @ 1 10
+2026-01-14 15:37:23.641 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\11\dublin_core.xml
+2026-01-14 15:37:23.642 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: MetroMech Engineering
+2026-01-14 15:37:23.644 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 2,80,000
+2026-01-14 15:37:23.646 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Arun Mehta
+2026-01-14 15:37:23.647 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Active
+2026-01-14 15:37:23.648 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-05-17
+2026-01-14 15:37:23.649 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\11\contents
+2026-01-14 15:37:23.746 INFO import - 88 @ 	Bitstream: legal2.pdf
+2026-01-14 15:37:23.804 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:23.805 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:23.805 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:23.932 INFO import - 88 @ 2 11
+2026-01-14 15:37:23.945 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\12\dublin_core.xml
+2026-01-14 15:37:23.945 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: SilverLine Manufacturing
+2026-01-14 15:37:23.946 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 4,95,000
+2026-01-14 15:37:23.948 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Shreya Nair
+2026-01-14 15:37:23.950 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Under Review
+2026-01-14 15:37:23.951 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-09-03
+2026-01-14 15:37:23.952 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\12\contents
+2026-01-14 15:37:24.067 INFO import - 88 @ 	Bitstream: legal3.pdf
+2026-01-14 15:37:24.111 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:24.112 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:24.112 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:24.239 INFO import - 88 @ 3 12
+2026-01-14 15:37:24.251 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\13\dublin_core.xml
+2026-01-14 15:37:24.251 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: CoreTech Industries Pvt. Ltd.
+2026-01-14 15:37:24.254 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 3,10,000
+2026-01-14 15:37:24.254 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Vikas Sethi
+2026-01-14 15:37:24.256 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Expired
+2026-01-14 15:37:24.257 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-08-22
+2026-01-14 15:37:24.258 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\13\contents
+2026-01-14 15:37:24.348 INFO import - 88 @ 	Bitstream: legal.pdf
+2026-01-14 15:37:24.404 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:24.405 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:24.405 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:24.541 INFO import - 88 @ 4 13
+2026-01-14 15:37:24.554 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\14\dublin_core.xml
+2026-01-14 15:37:24.554 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: Fusion Metal Products
+2026-01-14 15:37:24.555 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 8,20,000
+2026-01-14 15:37:24.556 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Isha Trivedi
+2026-01-14 15:37:24.557 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Active
+2026-01-14 15:37:24.559 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-06-14
+2026-01-14 15:37:24.560 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\14\contents
+2026-01-14 15:37:24.661 INFO import - 88 @ 	Bitstream: legal2.pdf
+2026-01-14 15:37:24.712 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:24.713 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:24.713 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:24.890 INFO import - 88 @ 5 14
+2026-01-14 15:37:24.905 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\15\dublin_core.xml
+2026-01-14 15:37:24.905 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: Pioneer Engineering Works
+2026-01-14 15:37:24.906 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 6,50,000
+2026-01-14 15:37:24.907 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Kiran Malhotra
+2026-01-14 15:37:24.909 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Under Review
+2026-01-14 15:37:24.911 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-02-26
+2026-01-14 15:37:24.913 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\15\contents
+2026-01-14 15:37:25.030 INFO import - 88 @ 	Bitstream: legal3.pdf
+2026-01-14 15:37:25.105 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:25.106 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:25.107 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:25.294 INFO import - 88 @ 6 15
+2026-01-14 15:37:25.343 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\16\dublin_core.xml
+2026-01-14 15:37:25.344 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: RapidTech Fabricators
+2026-01-14 15:37:25.346 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 1,95,000
+2026-01-14 15:37:25.347 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Deepak Chauhan
+2026-01-14 15:37:25.349 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Active
+2026-01-14 15:37:25.350 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-01-29
+2026-01-14 15:37:25.352 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\16\contents
+2026-01-14 15:37:25.488 INFO import - 88 @ 	Bitstream: legal.pdf
+2026-01-14 15:37:25.551 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:25.551 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:25.552 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:25.733 INFO import - 88 @ 7 16
+2026-01-14 15:37:25.748 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\17\dublin_core.xml
+2026-01-14 15:37:25.749 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: UltraForge Industries
+2026-01-14 15:37:25.751 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 5,40,000
+2026-01-14 15:37:25.754 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Sneha Kulkarni
+2026-01-14 15:37:25.755 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Expired
+2026-01-14 15:37:25.757 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-06-04
+2026-01-14 15:37:25.759 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\17\contents
+2026-01-14 15:37:25.867 INFO import - 88 @ 	Bitstream: legal2.pdf
+2026-01-14 15:37:25.913 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:25.914 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:25.915 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:26.075 INFO import - 88 @ 8 17
+2026-01-14 15:37:26.086 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\18\dublin_core.xml
+2026-01-14 15:37:26.086 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: HexaCore Manufacturing
+2026-01-14 15:37:26.088 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 7,30,000
+2026-01-14 15:37:26.089 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Harish Pillai
+2026-01-14 15:37:26.089 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Under Review
+2026-01-14 15:37:26.091 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-03-21
+2026-01-14 15:37:26.093 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\18\contents
+2026-01-14 15:37:26.177 INFO import - 88 @ 	Bitstream: legal3.pdf
+2026-01-14 15:37:26.224 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:26.225 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:26.226 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:26.376 INFO import - 88 @ 9 18
+2026-01-14 15:37:26.387 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\19\dublin_core.xml
+2026-01-14 15:37:26.387 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: Velocity Industrial Corp.
+2026-01-14 15:37:26.388 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 9,50,000
+2026-01-14 15:37:26.389 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Tanvi Agarwal
+2026-01-14 15:37:26.390 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Active
+2026-01-14 15:37:26.391 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-03-03
+2026-01-14 15:37:26.393 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\19\contents
+2026-01-14 15:37:26.474 INFO import - 88 @ 	Bitstream: legal.pdf
+2026-01-14 15:37:26.518 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:26.519 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:26.519 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:26.686 INFO import - 88 @ 10 19
+2026-01-14 15:37:26.699 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\2\dublin_core.xml
+2026-01-14 15:37:26.699 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: Zenith Manufacturing Co.
+2026-01-14 15:37:26.701 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 85,000
+2026-01-14 15:37:26.704 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Anita Sharma
+2026-01-14 15:37:26.705 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Expired
+2026-01-14 15:37:26.707 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-02-27
+2026-01-14 15:37:26.709 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\2\contents
+2026-01-14 15:37:26.814 INFO import - 88 @ 	Bitstream: legal2.pdf
+2026-01-14 15:37:26.847 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:26.848 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:26.848 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:27.055 INFO import - 88 @ 11 2
+2026-01-14 15:37:27.071 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\20\dublin_core.xml
+2026-01-14 15:37:27.071 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: IronBridge Engineering Pvt. Ltd.
+2026-01-14 15:37:27.073 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 2,20,000
+2026-01-14 15:37:27.076 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Manoj Saxena
+2026-01-14 15:37:27.077 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Expired
+2026-01-14 15:37:27.078 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-04-09
+2026-01-14 15:37:27.080 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\20\contents
+2026-01-14 15:37:27.192 INFO import - 88 @ 	Bitstream: legal2.pdf
+2026-01-14 15:37:27.256 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:27.256 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:27.257 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:27.446 INFO import - 88 @ 12 20
+2026-01-14 15:37:27.459 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\3\dublin_core.xml
+2026-01-14 15:37:27.459 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: BlueRock Industrial Systems
+2026-01-14 15:37:27.462 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 2,50,000
+2026-01-14 15:37:27.463 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Kunal Patel
+2026-01-14 15:37:27.464 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Under Review
+2026-01-14 15:37:27.465 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-08-08
+2026-01-14 15:37:27.467 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\3\contents
+2026-01-14 15:37:27.574 INFO import - 88 @ 	Bitstream: legal3.pdf
+2026-01-14 15:37:27.629 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:27.629 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:27.631 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:27.817 INFO import - 88 @ 13 3
+2026-01-14 15:37:27.832 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\4\dublin_core.xml
+2026-01-14 15:37:27.832 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: NovaTech Components Ltd.
+2026-01-14 15:37:27.834 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 5,75,000
+2026-01-14 15:37:27.835 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Meera Joshi
+2026-01-14 15:37:27.837 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Active
+2026-01-14 15:37:27.838 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-02-11
+2026-01-14 15:37:27.839 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\4\contents
+2026-01-14 15:37:27.935 INFO import - 88 @ 	Bitstream: legal.pdf
+2026-01-14 15:37:27.989 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:27.991 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:27.991 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:28.168 INFO import - 88 @ 14 4
+2026-01-14 15:37:28.376 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\5\dublin_core.xml
+2026-01-14 15:37:28.377 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: Prime Metal Works
+2026-01-14 15:37:28.378 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 3,40,000
+2026-01-14 15:37:28.378 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Sanjay Rao
+2026-01-14 15:37:28.381 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Under Review
+2026-01-14 15:37:28.381 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-05-23
+2026-01-14 15:37:28.384 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\5\contents
+2026-01-14 15:37:28.519 INFO import - 88 @ 	Bitstream: legal2.pdf
+2026-01-14 15:37:28.623 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:28.624 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:28.624 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:28.822 INFO import - 88 @ 15 5
+2026-01-14 15:37:28.871 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\6\dublin_core.xml
+2026-01-14 15:37:28.872 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: Stellar Machinery & Tools
+2026-01-14 15:37:28.874 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 9,90,000
+2026-01-14 15:37:28.875 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Pooja Deshmukh
+2026-01-14 15:37:28.875 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Expired
+2026-01-14 15:37:28.877 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-04-03
+2026-01-14 15:37:28.879 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\6\contents
+2026-01-14 15:37:28.994 INFO import - 88 @ 	Bitstream: legal3.pdf
+2026-01-14 15:37:29.057 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:29.057 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:29.058 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:29.271 INFO import - 88 @ 16 6
+2026-01-14 15:37:29.318 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\7\dublin_core.xml
+2026-01-14 15:37:29.319 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: GreenField Fabrication
+2026-01-14 15:37:29.319 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 4,25,000
+2026-01-14 15:37:29.322 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Amit Khanna
+2026-01-14 15:37:29.323 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Active
+2026-01-14 15:37:29.324 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-08-26
+2026-01-14 15:37:29.327 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\7\contents
+2026-01-14 15:37:29.439 INFO import - 88 @ 	Bitstream: legal.pdf
+2026-01-14 15:37:29.493 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:29.494 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:29.494 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:29.686 INFO import - 88 @ 17 7
+2026-01-14 15:37:29.736 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\8\dublin_core.xml
+2026-01-14 15:37:29.736 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: Orion Heavy Industries
+2026-01-14 15:37:29.738 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 6,10,000
+2026-01-14 15:37:29.739 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Neha Bansal
+2026-01-14 15:37:29.742 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Active
+2026-01-14 15:37:29.744 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2023-07-26
+2026-01-14 15:37:29.746 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\8\contents
+2026-01-14 15:37:29.841 INFO import - 88 @ 	Bitstream: legal2.pdf
+2026-01-14 15:37:29.887 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:29.887 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:29.889 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:30.118 INFO import - 88 @ 18 8
+2026-01-14 15:37:30.167 INFO import - 88 @ 	Loading dublin core from D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\9\dublin_core.xml
+2026-01-14 15:37:30.169 INFO import - 88 @ 	Schema: dc Element: organization Qualifier: none Value: Apex Precision Industries
+2026-01-14 15:37:30.172 INFO import - 88 @ 	Schema: dc Element: ContractValue Qualifier: none Value: 7,75,000
+2026-01-14 15:37:30.174 INFO import - 88 @ 	Schema: dc Element: ContractOwner Qualifier: none Value: Rajiv Menon
+2026-01-14 15:37:30.175 INFO import - 88 @ 	Schema: dc Element: ContractStatus Qualifier: none Value: Under Review
+2026-01-14 15:37:30.177 INFO import - 88 @ 	Schema: dc Element: date Qualifier: issued Value: 2024-06-19
+2026-01-14 15:37:30.178 INFO import - 88 @ 	Processing contents file: D:\techbets_manufacturing\dspace\imports\importSAF\75c3ab94-832e-4d84-9b5c-10b046200c09\legal_document.zip-75c3ab94-832e-4d84-9b5c-10b046200c09\9\contents
+2026-01-14 15:37:30.304 INFO import - 88 @ 	Bitstream: legal3.pdf
+2026-01-14 15:37:30.370 INFO import - 88 @ 	Bitstream: Thumbnail_TIT_01.jpg
+2026-01-14 15:37:30.371 INFO import - 88 @ Processing handle file: handle
+2026-01-14 15:37:30.371 WARNING import - 88 @ It appears there is no handle file -- generating one
+2026-01-14 15:37:30.576 INFO import - 88 @ 19 9
+2026-01-14 15:37:32.693 INFO import - 88 @ Started: 1768385241375
+2026-01-14 15:37:32.694 INFO import - 88 @ Ended: 1768385252693
+2026-01-14 15:37:32.694 INFO import - 88 @ Elapsed time: 11 secs (11318 msecs)
+2026-01-14 15:37:32.697 INFO import - 88 @ The script has completed
